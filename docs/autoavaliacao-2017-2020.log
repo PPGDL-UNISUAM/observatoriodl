@@ -1,4 +1,4 @@
-This is XeTeX, Version 3.141592653-2.6-0.999997 (TeX Live 2025) (preloaded format=xelatex 2026.2.16)  20 JUN 2026 11:28
+This is XeTeX, Version 3.141592653-2.6-0.999997 (TeX Live 2025) (preloaded format=xelatex 2026.2.16)  13 DEC 2026 15:35
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -820,190 +820,203 @@ Package: lscape 2020/05/28 v3.02 Landscape Pages (DPC)
 )
 Package pdflscape Info: Auto-detected driver: dvipdfm (xetex) on input line 98.
 
+)) (/usr/local/texlive/2025/texmf-dist/tex/latex/xltabular/xltabular.sty
+Package: xltabular 2025/02/28 v0.2i `xltabular' package (hv,RN)
+(/usr/local/texlive/2025/texmf-dist/tex/latex/tools/tabularx.sty
+Package: tabularx 2023/12/11 v2.12a `tabularx' package (DPC)
+\TX@col@width=\dimen260
+\TX@old@table=\dimen261
+\TX@old@col=\dimen262
+\TX@target=\dimen263
+\TX@delta=\dimen264
+\TX@cols=\count344
+\TX@ftn=\toks31
+) (/usr/local/texlive/2025/texmf-dist/tex/latex/ltablex/ltablex.sty
+Package: ltablex 2014/08/13 v1.1 Modified tabularx
 )) (/usr/local/texlive/2025/texmf-dist/tex/latex/tabularray/tabularray.sty
 Package: tabularray 2025-11-27 v2025C Typeset tabulars and arrays with LaTeX3
 (/usr/local/texlive/2025/texmf-dist/tex/latex/ninecolors/ninecolors.sty
 Package: ninecolors 2022-02-13 v2022D Select colors with proper color contrast
 )
-\g__tblr_nohyper_int=\count344
-\l__tblr_a_int=\count345
-\l__tblr_c_int=\count346
-\l__tblr_r_int=\count347
-\l__tblr_d_dim=\dimen260
-\l__tblr_h_dim=\dimen261
-\l__tblr_o_dim=\dimen262
-\l__tblr_p_dim=\dimen263
-\l__tblr_q_dim=\dimen264
-\l__tblr_r_dim=\dimen265
-\l__tblr_s_dim=\dimen266
-\l__tblr_t_dim=\dimen267
-\l__tblr_v_dim=\dimen268
-\l__tblr_w_dim=\dimen269
+\g__tblr_nohyper_int=\count345
+\l__tblr_a_int=\count346
+\l__tblr_c_int=\count347
+\l__tblr_r_int=\count348
+\l__tblr_d_dim=\dimen265
+\l__tblr_h_dim=\dimen266
+\l__tblr_o_dim=\dimen267
+\l__tblr_p_dim=\dimen268
+\l__tblr_q_dim=\dimen269
+\l__tblr_r_dim=\dimen270
+\l__tblr_s_dim=\dimen271
+\l__tblr_t_dim=\dimen272
+\l__tblr_v_dim=\dimen273
+\l__tblr_w_dim=\dimen274
 \l__tblr_a_box=\box112
 \l__tblr_b_box=\box113
 \l__tblr_c_box=\box114
 \l__tblr_d_box=\box115
-\c@tblrcount=\count348
-\c@colnum=\count349
-\c@rowcount=\count350
-\c@colcount=\count351
-\abovesep=\dimen270
-\belowsep=\dimen271
-\leftsep=\dimen272
-\rightsep=\dimen273
-\gTblrLevelInt=\count352
-\g__tblr_data_row_key_count_int=\count353
-\g__tblr_data_column_key_count_int=\count354
-\g__tblr_data_cell_key_count_int=\count355
-\g__tblr_array_int=\count356
-\l__tblr_key_count_int=\count357
-\l__tblr_key_quotient_int=\count358
-\l__tblr_key_quotient_two_int=\count359
-\l__tblr_key_remainder_int=\count360
-\g__tblr_data_str_value_count_int=\count361
-\lTblrChildTotalInt=\count362
-\lTblrChildHtotalInt=\count363
-\lTblrChildVtotalInt=\count364
-\l__child_diff_h_int=\count365
-\l__child_diff_v_int=\count366
-\l__child_sign_h_int=\count367
-\l__child_sign_v_int=\count368
-\l__child_step_int=\count369
-\lTblrDefaultHruleWidthDim=\dimen274
-\lTblrDefaultVruleWidthDim=\dimen275
-\l__tblr_split_balance_int=\count370
-\l__tblr_strut_dp_dim=\dimen276
-\l__tblr_strut_ht_dim=\dimen277
-\g__tblr_cell_wd_dim=\dimen278
-\g__tblr_cell_ht_dim=\dimen279
-\g__tblr_cell_head_dim=\dimen280
-\g__tblr_cell_foot_dim=\dimen281
+\c@tblrcount=\count349
+\c@colnum=\count350
+\c@rowcount=\count351
+\c@colcount=\count352
+\abovesep=\dimen275
+\belowsep=\dimen276
+\leftsep=\dimen277
+\rightsep=\dimen278
+\gTblrLevelInt=\count353
+\g__tblr_data_row_key_count_int=\count354
+\g__tblr_data_column_key_count_int=\count355
+\g__tblr_data_cell_key_count_int=\count356
+\g__tblr_array_int=\count357
+\l__tblr_key_count_int=\count358
+\l__tblr_key_quotient_int=\count359
+\l__tblr_key_quotient_two_int=\count360
+\l__tblr_key_remainder_int=\count361
+\g__tblr_data_str_value_count_int=\count362
+\lTblrChildTotalInt=\count363
+\lTblrChildHtotalInt=\count364
+\lTblrChildVtotalInt=\count365
+\l__child_diff_h_int=\count366
+\l__child_diff_v_int=\count367
+\l__child_sign_h_int=\count368
+\l__child_sign_v_int=\count369
+\l__child_step_int=\count370
+\lTblrDefaultHruleWidthDim=\dimen279
+\lTblrDefaultVruleWidthDim=\dimen280
+\l__tblr_split_balance_int=\count371
+\l__tblr_strut_dp_dim=\dimen281
+\l__tblr_strut_ht_dim=\dimen282
+\g__tblr_cell_wd_dim=\dimen283
+\g__tblr_cell_ht_dim=\dimen284
+\g__tblr_cell_head_dim=\dimen285
+\g__tblr_cell_foot_dim=\dimen286
 \l__tblr_measured_cell_box=\box116
 \g__tblr_last_box=\box117
 \l__tblr_temp_box=\box118
-\l__tblr_column_target_dim=\dimen282
-\l__tblr_hfuzz_dim=\dimen283
+\l__tblr_column_target_dim=\dimen287
+\l__tblr_hfuzz_dim=\dimen288
 \l__tblr_caption_box=\box119
 \l__tblr_caption_left_box=\box120
-\lTblrRowHeadInt=\count371
-\lTblrRowFootInt=\count372
+\lTblrRowHeadInt=\count372
+\lTblrRowFootInt=\count373
 \l__tblr_row_head_box=\box121
 \l__tblr_row_foot_box=\box122
-\l__tblr_row_head_foot_dim=\dimen284
-\lTblrTableWidthDim=\dimen285
+\l__tblr_row_head_foot_dim=\dimen289
+\lTblrTableWidthDim=\dimen290
 \l__tblr_table_firsthead_box=\box123
 \l__tblr_table_middlehead_box=\box124
 \l__tblr_table_lasthead_box=\box125
 \l__tblr_table_firstfoot_box=\box126
 \l__tblr_table_middlefoot_box=\box127
 \l__tblr_table_lastfoot_box=\box128
-\l__tblr_remain_height_dim=\dimen286
-\l__tblr_next_rows_dim=\dimen287
-\l__tblr_page_overfill_dim=\dimen288
-\l__tblr_long_from_int=\count373
-\l__tblr_long_to_int=\count374
-\l__tblr_curr_i_int=\count375
-\l__tblr_prev_i_int=\count376
-\lTblrTablePageInt=\count377
+\l__tblr_remain_height_dim=\dimen291
+\l__tblr_next_rows_dim=\dimen292
+\l__tblr_page_overfill_dim=\dimen293
+\l__tblr_long_from_int=\count374
+\l__tblr_long_to_int=\count375
+\l__tblr_curr_i_int=\count376
+\l__tblr_prev_i_int=\count377
+\lTblrTablePageInt=\count378
 \l__tblr_table_head_box=\box129
 \l__tblr_table_foot_box=\box130
-\l__tblr_table_head_foot_dim=\dimen289
-\l__tblr_table_head_body_foot_dim=\dimen290
+\l__tblr_table_head_foot_dim=\dimen294
+\l__tblr_table_head_body_foot_dim=\dimen295
 \l__tblr_table_box=\box131
-\lTblrRowFirstInt=\count378
-\lTblrRowLastInt=\count379
-\l__tblr_cover_box_a_dim=\dimen291
-\l__tblr_cover_box_b_dim=\dimen292
+\lTblrRowFirstInt=\count379
+\lTblrRowLastInt=\count380
+\l__tblr_cover_box_a_dim=\dimen296
+\l__tblr_cover_box_b_dim=\dimen297
 \l__tblr_table_hlines_box=\box132
 \l__tblr_hline_box=\box133
 \l__tblr_row_box=\box134
-\l__tblr_col_o_wd_dim=\dimen293
-\l__tblr_col_b_wd_dim=\dimen294
-\l__tblr_hline_leftskip_dim=\dimen295
-\l__tblr_hline_rightskip_dim=\dimen296
-\l__tblr_row_ht_dim=\dimen297
-\l__tblr_row_dp_dim=\dimen298
-\l__tblr_row_abovesep_dim=\dimen299
-\l__tblr_row_belowsep_dim=\dimen300
+\l__tblr_col_o_wd_dim=\dimen298
+\l__tblr_col_b_wd_dim=\dimen299
+\l__tblr_hline_leftskip_dim=\dimen300
+\l__tblr_hline_rightskip_dim=\dimen301
+\l__tblr_row_ht_dim=\dimen302
+\l__tblr_row_dp_dim=\dimen303
+\l__tblr_row_abovesep_dim=\dimen304
+\l__tblr_row_belowsep_dim=\dimen305
 \l__tblr_row_vlines_box=\box135
 \l__tblr_vline_box=\box136
 \l__tblr_cell_box=\box137
-\l__tblr_row_upper_dim=\dimen301
-\l__tblr_row_lower_dim=\dimen302
-\l__tblr_row_vpace_dim=\dimen303
-\l__tblr_vline_aboveskip_dim=\dimen304
-\l__tblr_vline_belowskip_dim=\dimen305
-\lTblrCellRowSpanInt=\count380
-\lTblrCellColSpanInt=\count381
-\l__tblr_cell_wd_dim=\dimen306
-\l__tblr_cell_ht_dim=\dimen307
-\lTblrCellAboveBorderWidthDim=\dimen308
-\lTblrCellBelowBorderWidthDim=\dimen309
-\lTblrCellLeftBorderWidthDim=\dimen310
-\lTblrCellRightBorderWidthDim=\dimen311
+\l__tblr_row_upper_dim=\dimen306
+\l__tblr_row_lower_dim=\dimen307
+\l__tblr_row_vpace_dim=\dimen308
+\l__tblr_vline_aboveskip_dim=\dimen309
+\l__tblr_vline_belowskip_dim=\dimen310
+\lTblrCellRowSpanInt=\count381
+\lTblrCellColSpanInt=\count382
+\l__tblr_cell_wd_dim=\dimen311
+\l__tblr_cell_ht_dim=\dimen312
+\lTblrCellAboveBorderWidthDim=\dimen313
+\lTblrCellBelowBorderWidthDim=\dimen314
+\lTblrCellLeftBorderWidthDim=\dimen315
+\lTblrCellRightBorderWidthDim=\dimen316
 \l__tblr_diag_box=\box138
-\l__tblr_cell_inner_wd_dim=\dimen312
-\l__tblr_cell_inner_dp_dim=\dimen313
-\l__tblr_cell_hanchor_dim=\dimen314
-\l__tblr_last_cell_table_ht_dim=\dimen315
-\l__tblr_last_cell_table_dp_dim=\dimen316
-\l__tblr_last_vline_wd_dim=\dimen317
+\l__tblr_cell_inner_wd_dim=\dimen317
+\l__tblr_cell_inner_dp_dim=\dimen318
+\l__tblr_cell_hanchor_dim=\dimen319
+\l__tblr_last_cell_table_ht_dim=\dimen320
+\l__tblr_last_cell_table_dp_dim=\dimen321
+\l__tblr_last_vline_wd_dim=\dimen322
 \l__tblr_tikz_node_box=\box139
 ) (/usr/local/texlive/2025/texmf-dist/tex/latex/float/float.sty
 Package: float 2001/11/08 v1.3d Float enhancements (AL)
-\c@float@type=\count382
-\float@exts=\toks31
+\c@float@type=\count383
+\float@exts=\toks32
 \float@box=\box140
-\@float@everytoks=\toks32
+\@float@everytoks=\toks33
 \@floatcapt=\box141
 ) (/usr/local/texlive/2025/texmf-dist/tex/latex/graphics/rotating.sty
 Package: rotating 2025/01/14 v2.16e rotated objects in LaTeX
 (/usr/local/texlive/2025/texmf-dist/tex/latex/base/ifthen.sty
 Package: ifthen 2024/03/16 v1.1e Standard LaTeX ifthen package (DPC)
 )
-\c@r@tfl@t=\count383
+\c@r@tfl@t=\count384
 \rotFPtop=\skip69
 \rotFPbot=\skip70
 \rot@float@box=\box142
-\rot@mess@toks=\toks33
+\rot@mess@toks=\toks34
 ) (/usr/local/texlive/2025/texmf-dist/tex/generic/ulem/ulem.sty
 \UL@box=\box143
 \UL@hyphenbox=\box144
 \UL@skip=\skip71
-\UL@hook=\toks34
-\UL@height=\dimen318
-\UL@pe=\count384
-\UL@pixel=\dimen319
+\UL@hook=\toks35
+\UL@height=\dimen323
+\UL@pe=\count385
+\UL@pixel=\dimen324
 \ULC@box=\box145
 Package: ulem 2019/11/18
-\ULdepth=\dimen320
+\ULdepth=\dimen325
 ) (/usr/local/texlive/2025/texmf-dist/tex/latex/tabu/tabu.sty
 Package: tabu 2019/01/11 v2.9 - flexible LaTeX tabulars (FC+tabu-fixed)
 (/usr/local/texlive/2025/texmf-dist/tex/latex/varwidth/varwidth.sty
 Package: varwidth 2009/03/30 ver 0.92;  Variable-width minipages
 \@vwid@box=\box146
-\sift@deathcycles=\count385
-\@vwid@loff=\dimen321
-\@vwid@roff=\dimen322
+\sift@deathcycles=\count386
+\@vwid@loff=\dimen326
+\@vwid@roff=\dimen327
 )
 ==> First Aid for varwidth.sty applied!
-\c@taburow=\count386
-\tabu@nbcols=\count387
-\tabu@cnt=\count388
-\tabu@Xcol=\count389
-\tabu@alloc=\count390
-\tabu@nested=\count391
-\tabu@target=\dimen323
-\tabu@spreadtarget=\dimen324
-\tabu@naturalX=\dimen325
-\tabucolX=\dimen326
-\tabu@Xsum=\dimen327
-\extrarowdepth=\dimen328
-\abovetabulinesep=\dimen329
-\belowtabulinesep=\dimen330
-\tabustrutrule=\dimen331
-\tabu@thebody=\toks35
-\tabu@footnotes=\toks36
+\c@taburow=\count387
+\tabu@nbcols=\count388
+\tabu@cnt=\count389
+\tabu@Xcol=\count390
+\tabu@alloc=\count391
+\tabu@nested=\count392
+\tabu@target=\dimen328
+\tabu@spreadtarget=\dimen329
+\tabu@naturalX=\dimen330
+\tabucolX=\dimen331
+\tabu@Xsum=\dimen332
+\extrarowdepth=\dimen333
+\abovetabulinesep=\dimen334
+\belowtabulinesep=\dimen335
+\tabustrutrule=\dimen336
+\tabu@thebody=\toks36
+\tabu@footnotes=\toks37
 \tabu@box=\box147
 \tabu@arstrutbox=\box148
 \tabu@hleads=\box149
@@ -1025,21 +1038,10 @@ Package: trimspaces 2009/09/17 v1.1 Trim spaces around a token list
 \TPTL@width=\skip73
 ) (/usr/local/texlive/2025/texmf-dist/tex/latex/makecell/makecell.sty
 Package: makecell 2009/08/03 V0.1e Managing of Tab Column Heads and Cells
-\rotheadsize=\dimen332
-\c@nlinenum=\count392
-\TeXr@lab=\toks37
-) (/usr/local/texlive/2025/texmf-dist/tex/latex/ltablex/ltablex.sty
-Package: ltablex 2014/08/13 v1.1 Modified tabularx
-(/usr/local/texlive/2025/texmf-dist/tex/latex/tools/tabularx.sty
-Package: tabularx 2023/12/11 v2.12a `tabularx' package (DPC)
-\TX@col@width=\dimen333
-\TX@old@table=\dimen334
-\TX@old@col=\dimen335
-\TX@target=\dimen336
-\TX@delta=\dimen337
-\TX@cols=\count393
-\TX@ftn=\toks38
-)) (/usr/local/texlive/2025/texmf-dist/tex/latex/letltxmacro/letltxmacro.sty
+\rotheadsize=\dimen337
+\c@nlinenum=\count393
+\TeXr@lab=\toks38
+) (/usr/local/texlive/2025/texmf-dist/tex/latex/letltxmacro/letltxmacro.sty
 Package: letltxmacro 2019/12/03 v1.6 Let assignment for LaTeX macros (HO)
 ) (/usr/local/texlive/2025/texmf-dist/tex/latex/pdfpages/pdfpages.sty
 Package: pdfpages 2025/07/23 v0.6g Insert pages of external PDF documents (AM)
@@ -1609,26 +1611,26 @@ LaTeX Warning: Label `tab:turmas' multiply defined.
 )
 \openout1 = `autoavaliacao-2017-2020.aux'.
 
-LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 195.
-LaTeX Font Info:    ... okay on input line 195.
-LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 195.
-LaTeX Font Info:    ... okay on input line 195.
-LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 195.
-LaTeX Font Info:    ... okay on input line 195.
-LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 195.
-LaTeX Font Info:    ... okay on input line 195.
-LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 195.
-LaTeX Font Info:    ... okay on input line 195.
-LaTeX Font Info:    Checking defaults for TU/lmr/m/n on input line 195.
-LaTeX Font Info:    ... okay on input line 195.
-LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 195.
-LaTeX Font Info:    ... okay on input line 195.
-LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 195.
-LaTeX Font Info:    ... okay on input line 195.
-LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 195.
-LaTeX Font Info:    ... okay on input line 195.
-LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 195.
-LaTeX Font Info:    ... okay on input line 195.
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 200.
+LaTeX Font Info:    ... okay on input line 200.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 200.
+LaTeX Font Info:    ... okay on input line 200.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 200.
+LaTeX Font Info:    ... okay on input line 200.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 200.
+LaTeX Font Info:    ... okay on input line 200.
+LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 200.
+LaTeX Font Info:    ... okay on input line 200.
+LaTeX Font Info:    Checking defaults for TU/lmr/m/n on input line 200.
+LaTeX Font Info:    ... okay on input line 200.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 200.
+LaTeX Font Info:    ... okay on input line 200.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 200.
+LaTeX Font Info:    ... okay on input line 200.
+LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 200.
+LaTeX Font Info:    ... okay on input line 200.
+LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 200.
+LaTeX Font Info:    ... okay on input line 200.
 *geometry* driver: auto-detecting
 *geometry* detected driver: xetex
 *geometry* verbose mode - [ preamble ] result:
@@ -1664,19 +1666,19 @@ LaTeX Font Info:    ... okay on input line 195.
 * (1in=72.27pt=25.4mm, 1cm=28.453pt)
 
 LaTeX Font Info:    Overwriting math alphabet `\mathrm' in version `normal'
-(Font)                  OT1/lmr/m/n --> TU/lmr/m/n on input line 195.
+(Font)                  OT1/lmr/m/n --> TU/lmr/m/n on input line 200.
 LaTeX Font Info:    Overwriting math alphabet `\mathit' in version `normal'
-(Font)                  OT1/lmr/m/it --> TU/lmr/m/it on input line 195.
+(Font)                  OT1/lmr/m/it --> TU/lmr/m/it on input line 200.
 LaTeX Font Info:    Overwriting math alphabet `\mathbf' in version `normal'
-(Font)                  OT1/lmr/bx/n --> TU/lmr/bx/n on input line 195.
+(Font)                  OT1/lmr/bx/n --> TU/lmr/bx/n on input line 200.
 LaTeX Font Info:    Overwriting math alphabet `\mathsf' in version `normal'
-(Font)                  OT1/lmss/m/n --> TU/lmss/m/n on input line 195.
+(Font)                  OT1/lmss/m/n --> TU/lmss/m/n on input line 200.
 LaTeX Font Info:    Overwriting math alphabet `\mathsf' in version `bold'
-(Font)                  OT1/lmss/bx/n --> TU/lmss/bx/n on input line 195.
+(Font)                  OT1/lmss/bx/n --> TU/lmss/bx/n on input line 200.
 LaTeX Font Info:    Overwriting math alphabet `\mathtt' in version `normal'
-(Font)                  OT1/lmtt/m/n --> TU/lmtt/m/n on input line 195.
+(Font)                  OT1/lmtt/m/n --> TU/lmtt/m/n on input line 200.
 LaTeX Font Info:    Overwriting math alphabet `\mathtt' in version `bold'
-(Font)                  OT1/lmtt/m/n --> TU/lmtt/bx/n on input line 195.
+(Font)                  OT1/lmtt/m/n --> TU/lmtt/bx/n on input line 200.
 
 Package fontspec Info: 
 (fontspec)             latinmodern-math scale = 0.9999964596882403.
@@ -1707,7 +1709,7 @@ pt=math;language=dflt;"
 pt=math;language=dflt;"
 
 LaTeX Font Info:    Font shape `TU/latinmodern-math.otf(0)/m/n' will be
-(Font)              scaled to size 10.0pt on input line 195.
+(Font)              scaled to size 10.0pt on input line 200.
 
 Package fontspec Info: 
 (fontspec)             latinmodern-math scale = 0.9999964596882403.
@@ -1750,18 +1752,18 @@ ath.otf]/OT:script=math;language=dflt;+ssty=1;"
 pt=math;language=dflt;"
 
 LaTeX Font Info:    Font shape `TU/latinmodern-math.otf(1)/m/n' will be
-(Font)              scaled to size 10.0pt on input line 195.
+(Font)              scaled to size 10.0pt on input line 200.
 LaTeX Font Info:    Encoding `OT1' has changed to `TU' for symbol font
-(Font)              `operators' in the math version `normal' on input line 195.
+(Font)              `operators' in the math version `normal' on input line 200.
 
 LaTeX Font Info:    Overwriting symbol font `operators' in version `normal'
 (Font)                  OT1/lmr/m/n --> TU/latinmodern-math.otf(1)/m/n on input
- line 195.
+ line 200.
 LaTeX Font Info:    Encoding `OT1' has changed to `TU' for symbol font
-(Font)              `operators' in the math version `bold' on input line 195.
+(Font)              `operators' in the math version `bold' on input line 200.
 LaTeX Font Info:    Overwriting symbol font `operators' in version `bold'
 (Font)                  OT1/lmr/bx/n --> TU/latinmodern-math.otf(1)/b/n on inpu
-t line 195.
+t line 200.
 
 Package fontspec Info: 
 (fontspec)             latinmodern-math scale = 0.9999964596882403.
@@ -1835,15 +1837,15 @@ ript=math;language=dflt;"<6-8.5>s*[1.000096459334209]"[latinmodern-math.otf]/OT
 t=math;language=dflt;"
 
 LaTeX Font Info:    Encoding `OMS' has changed to `TU' for symbol font
-(Font)              `symbols' in the math version `normal' on input line 195.
+(Font)              `symbols' in the math version `normal' on input line 200.
 LaTeX Font Info:    Overwriting symbol font `symbols' in version `normal'
 (Font)                  OMS/lmsy/m/n --> TU/latinmodern-math.otf(2)/m/n on inpu
-t line 195.
+t line 200.
 LaTeX Font Info:    Encoding `OMS' has changed to `TU' for symbol font
-(Font)              `symbols' in the math version `bold' on input line 195.
+(Font)              `symbols' in the math version `bold' on input line 200.
 LaTeX Font Info:    Overwriting symbol font `symbols' in version `bold'
 (Font)                  OMS/lmsy/b/n --> TU/latinmodern-math.otf(2)/b/n on inpu
-t line 195.
+t line 200.
 
 Package fontspec Info: 
 (fontspec)             latinmodern-math scale = 0.9999964596882403.
@@ -1911,27 +1913,27 @@ ath.otf]/OT:script=math;language=dflt;+ssty=1;"
 pt=math;language=dflt;"
 
 LaTeX Font Info:    Encoding `OMX' has changed to `TU' for symbol font
-(Font)              `largesymbols' in the math version `normal' on input line 1
-95.
+(Font)              `largesymbols' in the math version `normal' on input line 2
+00.
 LaTeX Font Info:    Overwriting symbol font `largesymbols' in version `normal'
 (Font)                  OMX/lmex/m/n --> TU/latinmodern-math.otf(3)/m/n on inpu
-t line 195.
+t line 200.
 LaTeX Font Info:    Encoding `OMX' has changed to `TU' for symbol font
-(Font)              `largesymbols' in the math version `bold' on input line 195
+(Font)              `largesymbols' in the math version `bold' on input line 200
 .
 LaTeX Font Info:    Overwriting symbol font `largesymbols' in version `bold'
 (Font)                  OMX/lmex/m/n --> TU/latinmodern-math.otf(3)/b/n on inpu
-t line 195.
+t line 200.
 Package microtype Info: Patching varwidth to enable character protrusion.
 \MT@vwid@leftmargin=\dimen408
 \MT@vwid@rightmargin=\dimen409
-LaTeX Info: Redefining \microtypecontext on input line 195.
-Package microtype Info: Applying patch `item' on input line 195.
-Package microtype Info: Applying patch `toc' on input line 195.
-Package microtype Info: Applying patch `eqnum' on input line 195.
-Package microtype Info: Applying patch `footnote' on input line 195.
-Package microtype Info: Applying patch `verbatim' on input line 195.
-LaTeX Info: Redefining \microtypesetup on input line 195.
+LaTeX Info: Redefining \microtypecontext on input line 200.
+Package microtype Info: Applying patch `item' on input line 200.
+Package microtype Info: Applying patch `toc' on input line 200.
+Package microtype Info: Applying patch `eqnum' on input line 200.
+Package microtype Info: Applying patch `footnote' on input line 200.
+Package microtype Info: Applying patch `verbatim' on input line 200.
+LaTeX Info: Redefining \microtypesetup on input line 200.
 Package microtype Info: Character protrusion enabled (level 2).
 Package microtype Info: Using protrusion set `basicmath'.
 Package microtype Info: No adjustment of tracking.
@@ -1942,7 +1944,7 @@ Package microtype Info: No adjustment of kerning.
 File: mt-LatinModernRoman.cfg 2026/02/26 v1.2 microtype config. file: Latin Mod
 ern Roman (RS)
 )
-Package hyperref Info: Link coloring OFF on input line 195.
+Package hyperref Info: Link coloring OFF on input line 200.
 
 (/usr/local/texlive/2025/texmf-dist/tex/latex/translations/translations-basic-d
 ictionary-brazil.trsl
@@ -1950,7 +1952,7 @@ File: translations-basic-dictionary-brazil.trsl (brazil translation file `trans
 lations-basic-dictionary')
 )
 Package translations Info: loading dictionary `translations-basic-dictionary' f
-or `brazil'. on input line 195.
+or `brazil'. on input line 200.
 File: PPG/Images/Cover-1.pdf Graphic file (type pdf)
 <use PPG/Images/Cover-1.pdf>
 File: PPG/Images/Cover-1.pdf Graphic file (type pdf)
@@ -2024,794 +2026,814 @@ File: mt-msb.cfg 2005/06/01 v1.0 microtype config. file: AMS symbols (b) (RS)
 
 
 ] [2]
-Overfull \hbox (7.67752pt too wide) in paragraph at lines 291--291
+Overfull \hbox (7.67752pt too wide) in paragraph at lines 296--296
 []\TU/lmr/bx/n/10 Doutorado 
  []
 
 
-Overfull \hbox (1.69751pt too wide) in paragraph at lines 291--291
+Overfull \hbox (1.69751pt too wide) in paragraph at lines 296--296
 []\TU/lmr/bx/n/10 Mestrado 
  []
 
 
-Overfull \hbox (7.67752pt too wide) in paragraph at lines 291--291
+Overfull \hbox (7.67752pt too wide) in paragraph at lines 296--296
 []\TU/lmr/bx/n/10 Doutorado 
  []
 
 
-Overfull \hbox (1.69751pt too wide) in paragraph at lines 291--291
+Overfull \hbox (1.69751pt too wide) in paragraph at lines 296--296
 []\TU/lmr/bx/n/10 Mestrado 
  []
 
 [3]
-Overfull \hbox (7.67752pt too wide) in paragraph at lines 324--324
+Overfull \hbox (7.67752pt too wide) in paragraph at lines 329--329
 []\TU/lmr/bx/n/10 Doutorado 
  []
 
 
-Overfull \hbox (1.69751pt too wide) in paragraph at lines 324--324
+Overfull \hbox (1.69751pt too wide) in paragraph at lines 329--329
 []\TU/lmr/bx/n/10 Mestrado 
  []
 
 
-Overfull \hbox (7.67752pt too wide) in paragraph at lines 324--324
+Overfull \hbox (7.67752pt too wide) in paragraph at lines 329--329
 []\TU/lmr/bx/n/10 Doutorado 
  []
 
 
-Overfull \hbox (1.69751pt too wide) in paragraph at lines 324--324
+Overfull \hbox (1.69751pt too wide) in paragraph at lines 329--329
 []\TU/lmr/bx/n/10 Mestrado 
  []
 
 [4]
-Overfull \hbox (1.66045pt too wide) in paragraph at lines 342--342
-[]\TU/lmr/bx/n/10 2017|  
+Overfull \hbox (1.66045pt too wide) in paragraph at lines 347--347
+[]|\TU/lmr/bx/n/10 2017|  
  []
 
 
-Overfull \hbox (1.66045pt too wide) in paragraph at lines 342--342
-[]\TU/lmr/bx/n/10 2018|  
+Overfull \hbox (1.66045pt too wide) in paragraph at lines 347--347
+[]|\TU/lmr/bx/n/10 2018|  
  []
 
 
-Overfull \hbox (1.66045pt too wide) in paragraph at lines 342--342
-[]\TU/lmr/bx/n/10 2019|  
+Overfull \hbox (1.66045pt too wide) in paragraph at lines 347--347
+[]|\TU/lmr/bx/n/10 2019|  
  []
 
 
-Overfull \hbox (1.66045pt too wide) in paragraph at lines 342--342
-[]\TU/lmr/bx/n/10 2020|  
+Overfull \hbox (1.66045pt too wide) in paragraph at lines 347--347
+[]|\TU/lmr/bx/n/10 2020|  
  []
 
 
-Overfull \hbox (15.0944pt too wide) in paragraph at lines 332--343
- [][] 
+Overfull \hbox (15.0944pt too wide) in alignment at lines 347--347
+[][][][][][] 
  []
 
 [5]
-Overfull \hbox (7.37837pt too wide) in paragraph at lines 362--362
+Overfull \hbox (7.37837pt too wide) in paragraph at lines 367--367
 []\TU/lmr/m/n/10 01/01/2006 
  []
 
 
-Overfull \hbox (7.37837pt too wide) in paragraph at lines 362--362
+Overfull \hbox (7.37837pt too wide) in paragraph at lines 367--367
 []\TU/lmr/m/n/10 01/01/2006 
  []
 
 [6]
-Overfull \hbox (1.66045pt too wide) in paragraph at lines 388--388
-[]\TU/lmr/bx/n/10 2017|  
+Overfull \hbox (1.66045pt too wide) in paragraph at lines 393--393
+[]|\TU/lmr/bx/n/10 2017|  
  []
 
 
-Overfull \hbox (1.66045pt too wide) in paragraph at lines 388--388
-[]\TU/lmr/bx/n/10 2018|  
+Overfull \hbox (1.66045pt too wide) in paragraph at lines 393--393
+[]|\TU/lmr/bx/n/10 2018|  
  []
 
 
-Overfull \hbox (1.66045pt too wide) in paragraph at lines 388--388
-[]\TU/lmr/bx/n/10 2019|  
+Overfull \hbox (1.66045pt too wide) in paragraph at lines 393--393
+[]|\TU/lmr/bx/n/10 2019|  
  []
 
 
-Overfull \hbox (1.66045pt too wide) in paragraph at lines 388--388
-[]\TU/lmr/bx/n/10 2020|  
+Overfull \hbox (1.66045pt too wide) in paragraph at lines 393--393
+[]|\TU/lmr/bx/n/10 2020|  
  []
 
 
-Overfull \hbox (15.0944pt too wide) in paragraph at lines 370--389
- [][] 
+Overfull \hbox (15.0944pt too wide) in alignment at lines 393--393
+[][][][][][] 
  []
 
 [7]
-Overfull \hbox (7.37837pt too wide) in paragraph at lines 410--410
+Overfull \hbox (7.37837pt too wide) in paragraph at lines 415--415
 []\TU/lmr/m/n/10 01/01/2012 
  []
 
 
-Overfull \hbox (7.37837pt too wide) in paragraph at lines 410--410
+Overfull \hbox (7.37837pt too wide) in paragraph at lines 415--415
 []\TU/lmr/m/n/10 01/01/2012 
  []
 
 
-Overfull \hbox (7.37837pt too wide) in paragraph at lines 410--410
+Overfull \hbox (7.37837pt too wide) in paragraph at lines 415--415
 []\TU/lmr/m/n/10 01/05/2018 
  []
 
 
-Overfull \hbox (7.37837pt too wide) in paragraph at lines 410--410
+Overfull \hbox (7.37837pt too wide) in paragraph at lines 415--415
 []\TU/lmr/m/n/10 01/01/2012 
  []
 
 [8]
-Overfull \hbox (7.37837pt too wide) in paragraph at lines 410--410
+Overfull \hbox (7.37837pt too wide) in paragraph at lines 415--415
 []\TU/lmr/m/n/10 01/01/2012 
  []
 
 
-Overfull \hbox (7.37837pt too wide) in paragraph at lines 410--410
+Overfull \hbox (7.37837pt too wide) in paragraph at lines 415--415
 []\TU/lmr/m/n/10 01/05/2018 
  []
 
 [9]
-Overfull \hbox (1.66045pt too wide) in paragraph at lines 449--449
-[]\TU/lmr/bx/n/10 2017|  
+Overfull \hbox (1.66045pt too wide) in paragraph at lines 454--454
+[]|\TU/lmr/bx/n/10 2017|  
  []
 
 
-Overfull \hbox (1.66045pt too wide) in paragraph at lines 449--449
-[]\TU/lmr/bx/n/10 2018|  
+Overfull \hbox (1.66045pt too wide) in paragraph at lines 454--454
+[]|\TU/lmr/bx/n/10 2018|  
  []
 
 
-Overfull \hbox (1.66045pt too wide) in paragraph at lines 449--449
-[]\TU/lmr/bx/n/10 2019|  
+Overfull \hbox (1.66045pt too wide) in paragraph at lines 454--454
+[]|\TU/lmr/bx/n/10 2019|  
  []
 
 
-Overfull \hbox (1.66045pt too wide) in paragraph at lines 449--449
-[]\TU/lmr/bx/n/10 2020|  
+Overfull \hbox (1.66045pt too wide) in paragraph at lines 454--454
+[]|\TU/lmr/bx/n/10 2020|  
  []
 
 
-Overfull \hbox (15.0944pt too wide) in paragraph at lines 418--450
- [][] 
+Overfull \hbox (15.0944pt too wide) in alignment at lines 454--454
+[][][][][][] 
  []
 
 [10]
-Underfull \hbox (badness 2980) in paragraph at lines 517--517
+Underfull \hbox (badness 2980) in paragraph at lines 522--522
 \TU/lmr/bx/n/10 Cadeias Produtivas Sus-
  []
 
 
-Underfull \hbox (badness 3068) in paragraph at lines 517--517
+Underfull \hbox (badness 3068) in paragraph at lines 522--522
 []\TU/lmr/m/n/10 Agronegocio Aquícola Como
  []
 
 
-Underfull \hbox (badness 2237) in paragraph at lines 517--517
+Underfull \hbox (badness 2237) in paragraph at lines 522--522
 []\TU/lmr/m/n/10 Avaliação Da Incidência Do
  []
 
 
-Underfull \hbox (badness 1418) in paragraph at lines 517--517
+Underfull \hbox (badness 1418) in paragraph at lines 522--522
 \TU/lmr/m/n/10 Do Tratamento De Doenças
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 517--517
+Underfull \hbox (badness 10000) in paragraph at lines 522--522
 []\TU/lmr/m/n/10 Cultura Africana e Afro-
  []
 
 
-Underfull \hbox (badness 4927) in paragraph at lines 517--517
+Underfull \hbox (badness 4927) in paragraph at lines 522--522
 []\TU/lmr/m/n/10 Aproveitamento Integral De
  []
 
 
-Underfull \hbox (badness 2662) in paragraph at lines 517--517
+Underfull \hbox (badness 2662) in paragraph at lines 522--522
 \TU/lmr/m/n/10 Alimentos: Desenvolvimento
  []
 
 
-Underfull \hbox (badness 2573) in paragraph at lines 517--517
+Underfull \hbox (badness 2573) in paragraph at lines 522--522
 \TU/lmr/m/n/10 Melão (Cucumis Melo L. )
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 517--517
+Underfull \hbox (badness 10000) in paragraph at lines 522--522
 []\TU/lmr/m/n/10 Desenvolvimento De No-
  []
 
 
-Underfull \hbox (badness 1748) in paragraph at lines 517--517
+Underfull \hbox (badness 1748) in paragraph at lines 522--522
 \TU/lmr/m/n/10 vas Tecnologias Aplicadas à
  []
 
 
-Underfull \hbox (badness 1715) in paragraph at lines 517--517
+Underfull \hbox (badness 1715) in paragraph at lines 522--522
 []\TU/lmr/m/n/10 Estruturação Do Núcleo De
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 517--517
+Underfull \hbox (badness 10000) in paragraph at lines 522--522
 \TU/lmr/m/n/10 Inovação Tecnológica Do
  []
 
 
-Underfull \hbox (badness 1616) in paragraph at lines 517--517
+Underfull \hbox (badness 1616) in paragraph at lines 522--522
 \TU/lmr/m/n/10 Envelhecimento Em Ambien-
  []
 
 
-Underfull \hbox (badness 6428) in paragraph at lines 517--517
+Underfull \hbox (badness 6428) in paragraph at lines 522--522
 []\TU/lmr/m/n/10 Construção De Uma Rede
  []
 
 
-Underfull \hbox (badness 6428) in paragraph at lines 517--517
+Underfull \hbox (badness 6428) in paragraph at lines 522--522
 []\TU/lmr/m/n/10 Construção De Uma Rede
  []
 
 
-Underfull \hbox (badness 4036) in paragraph at lines 517--517
+Underfull \hbox (badness 4036) in paragraph at lines 522--522
 []\TU/lmr/m/n/10 Desenvolvimento Da Cadeia
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 517--517
+Underfull \hbox (badness 10000) in paragraph at lines 522--522
 \TU/lmr/m/n/10 Produtiva Da Maricultura:
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 517--517
+Underfull \hbox (badness 10000) in paragraph at lines 522--522
 \TU/lmr/m/n/10 Controle Informatizado Da
  []
 
 
-Underfull \hbox (badness 1590) in paragraph at lines 517--517
+Underfull \hbox (badness 1590) in paragraph at lines 522--522
 \TU/lmr/m/n/10 Compósitos Reforçados Com
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 517--517
+Underfull \hbox (badness 10000) in paragraph at lines 522--522
 []\TU/lmr/m/n/10 Educação, Esporte, Saúde,
  []
 
 
-Underfull \hbox (badness 5681) in paragraph at lines 517--517
+Underfull \hbox (badness 5681) in paragraph at lines 522--522
 \TU/lmr/m/n/10 Inclusão e Meio Ambiente:
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 517--517
+Underfull \hbox (badness 10000) in paragraph at lines 522--522
 []\TU/lmr/m/n/10 Desenvolvimento De Novos
  []
 
 
-Underfull \hbox (badness 8113) in paragraph at lines 517--517
+Underfull \hbox (badness 8113) in paragraph at lines 522--522
 \TU/lmr/m/n/10 tentável Para Geração De
  []
 
 
-Underfull \hbox (badness 6125) in paragraph at lines 517--517
+Underfull \hbox (badness 6125) in paragraph at lines 522--522
 []\TU/lmr/m/n/10 Desenvolvimento Tecnológico
  []
 
 
-Underfull \hbox (badness 4242) in paragraph at lines 517--517
+Underfull \hbox (badness 4242) in paragraph at lines 522--522
 \TU/lmr/m/n/10 Em Unidades Militares Da
  []
 
 
-Underfull \hbox (badness 4366) in paragraph at lines 517--517
+Underfull \hbox (badness 4366) in paragraph at lines 522--522
 []\TU/lmr/m/n/10 Formação De Pessoal Com
  []
 
 
-Underfull \hbox (badness 2285) in paragraph at lines 517--517
+Underfull \hbox (badness 2285) in paragraph at lines 522--522
 \TU/lmr/m/n/10 Saúde Gerados Pelo o Uso
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 517--517
+Underfull \hbox (badness 10000) in paragraph at lines 522--522
 []\TU/lmr/m/n/10 Implicações Do Ambiente
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 517--517
+Underfull \hbox (badness 10000) in paragraph at lines 522--522
 \TU/lmr/m/n/10 No Processo De Ensino-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 517--517
+Underfull \hbox (badness 10000) in paragraph at lines 522--522
 []\TU/lmr/m/n/10 Laboratório Multidisciplinar
  []
 
 
-Underfull \hbox (badness 3000) in paragraph at lines 517--517
+Underfull \hbox (badness 3000) in paragraph at lines 522--522
 \TU/lmr/m/n/10 De Estudos Da Linguagem:
  []
 
 
-Underfull \hbox (badness 1286) in paragraph at lines 517--517
+Underfull \hbox (badness 1286) in paragraph at lines 522--522
 \TU/lmr/m/n/10 neiro Como Eixo Integrador
  []
 
 
-Underfull \hbox (badness 2237) in paragraph at lines 517--517
+Underfull \hbox (badness 2237) in paragraph at lines 522--522
 []\TU/lmr/m/n/10 Levantamento e Análise So-
  []
 
 
-Underfull \hbox (badness 3826) in paragraph at lines 517--517
+Underfull \hbox (badness 3826) in paragraph at lines 522--522
 \TU/lmr/m/n/10 cioambiental Do Bairro De
  []
 
 
-Underfull \hbox (badness 1281) in paragraph at lines 517--517
+Underfull \hbox (badness 1281) in paragraph at lines 522--522
 \TU/lmr/m/n/10 loto Para Gestão, Produção
  []
 
 
-Underfull \hbox (badness 1057) in paragraph at lines 517--517
+Underfull \hbox (badness 1057) in paragraph at lines 522--522
 \TU/lmr/m/n/10 Microempreendedorismo Para
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 517--517
+Underfull \hbox (badness 10000) in paragraph at lines 522--522
 []\TU/lmr/m/n/10 Modelagem Numérica Da
  []
 
 
-Underfull \hbox (badness 2717) in paragraph at lines 517--517
+Underfull \hbox (badness 2717) in paragraph at lines 522--522
 \TU/lmr/m/n/10 Transferência De Calor Em
  []
 
 
-Underfull \hbox (badness 1377) in paragraph at lines 517--517
+Underfull \hbox (badness 1377) in paragraph at lines 522--522
 []\TU/lmr/m/n/10 Mapeamento Etnobotânico e
  []
 
 
-Underfull \hbox (badness 1062) in paragraph at lines 517--517
+Underfull \hbox (badness 1062) in paragraph at lines 522--522
 \TU/lmr/m/n/10 Medicinais Em Comunidades
  []
 
 
-Underfull \hbox (badness 1708) in paragraph at lines 517--517
+Underfull \hbox (badness 1708) in paragraph at lines 522--522
 []\TU/lmr/m/n/10 Projeto Horizontes: Capital
  []
 
 
-Underfull \hbox (badness 2941) in paragraph at lines 517--517
+Underfull \hbox (badness 2941) in paragraph at lines 522--522
 []\TU/lmr/m/n/10 Segurança Do Trabalho Na
  []
 
 
-Underfull \hbox (badness 2980) in paragraph at lines 517--517
+Underfull \hbox (badness 2980) in paragraph at lines 522--522
 \TU/lmr/bx/n/10 Cadeias Produtivas Sus-
  []
 
 
-Underfull \hbox (badness 3068) in paragraph at lines 517--517
+Underfull \hbox (badness 3068) in paragraph at lines 522--522
 []\TU/lmr/m/n/10 Agronegocio Aquícola Como
  []
 
 
-Underfull \hbox (badness 2237) in paragraph at lines 517--517
+Underfull \hbox (badness 2237) in paragraph at lines 522--522
 []\TU/lmr/m/n/10 Avaliação Da Incidência Do
  []
 
 
-Underfull \hbox (badness 1418) in paragraph at lines 517--517
+Underfull \hbox (badness 1418) in paragraph at lines 522--522
 \TU/lmr/m/n/10 Do Tratamento De Doenças
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 517--517
+Underfull \hbox (badness 10000) in paragraph at lines 522--522
 []\TU/lmr/m/n/10 Cultura Africana e Afro-
  []
 
 
-Underfull \hbox (badness 4927) in paragraph at lines 517--517
+Underfull \hbox (badness 4927) in paragraph at lines 522--522
 []\TU/lmr/m/n/10 Aproveitamento Integral De
  []
 
 
-Underfull \hbox (badness 2662) in paragraph at lines 517--517
+Underfull \hbox (badness 2662) in paragraph at lines 522--522
 \TU/lmr/m/n/10 Alimentos: Desenvolvimento
  []
 
 
-Underfull \hbox (badness 2573) in paragraph at lines 517--517
+Underfull \hbox (badness 2573) in paragraph at lines 522--522
 \TU/lmr/m/n/10 Melão (Cucumis Melo L. )
  []
 
 [11
 
 ]
-Underfull \hbox (badness 10000) in paragraph at lines 517--517
+Underfull \hbox (badness 10000) in paragraph at lines 522--522
 []\TU/lmr/m/n/10 Desenvolvimento De No-
  []
 
 
-Underfull \hbox (badness 1748) in paragraph at lines 517--517
+Underfull \hbox (badness 1748) in paragraph at lines 522--522
 \TU/lmr/m/n/10 vas Tecnologias Aplicadas à
  []
 
 
-Underfull \hbox (badness 1715) in paragraph at lines 517--517
+Underfull \hbox (badness 1715) in paragraph at lines 522--522
 []\TU/lmr/m/n/10 Estruturação Do Núcleo De
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 517--517
+Underfull \hbox (badness 10000) in paragraph at lines 522--522
 \TU/lmr/m/n/10 Inovação Tecnológica Do
  []
 
 
-Underfull \hbox (badness 1616) in paragraph at lines 517--517
+Underfull \hbox (badness 1616) in paragraph at lines 522--522
 \TU/lmr/m/n/10 Envelhecimento Em Ambien-
  []
 
 
-Underfull \hbox (badness 6428) in paragraph at lines 517--517
+Underfull \hbox (badness 6428) in paragraph at lines 522--522
 []\TU/lmr/m/n/10 Construção De Uma Rede
  []
 
 
-Underfull \hbox (badness 6428) in paragraph at lines 517--517
+Underfull \hbox (badness 6428) in paragraph at lines 522--522
 []\TU/lmr/m/n/10 Construção De Uma Rede
  []
 
 
-Underfull \hbox (badness 4036) in paragraph at lines 517--517
+Underfull \hbox (badness 4036) in paragraph at lines 522--522
 []\TU/lmr/m/n/10 Desenvolvimento Da Cadeia
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 517--517
+Underfull \hbox (badness 10000) in paragraph at lines 522--522
 \TU/lmr/m/n/10 Produtiva Da Maricultura:
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 517--517
+Underfull \hbox (badness 10000) in paragraph at lines 522--522
 \TU/lmr/m/n/10 Controle Informatizado Da
  []
 
 [12]
-Underfull \hbox (badness 1590) in paragraph at lines 517--517
+Underfull \hbox (badness 1590) in paragraph at lines 522--522
 \TU/lmr/m/n/10 Compósitos Reforçados Com
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 517--517
+Underfull \hbox (badness 10000) in paragraph at lines 522--522
 []\TU/lmr/m/n/10 Educação, Esporte, Saúde,
  []
 
 
-Underfull \hbox (badness 5681) in paragraph at lines 517--517
+Underfull \hbox (badness 5681) in paragraph at lines 522--522
 \TU/lmr/m/n/10 Inclusão e Meio Ambiente:
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 517--517
+Underfull \hbox (badness 10000) in paragraph at lines 522--522
 []\TU/lmr/m/n/10 Desenvolvimento De Novos
  []
 
 
-Underfull \hbox (badness 8113) in paragraph at lines 517--517
+Underfull \hbox (badness 8113) in paragraph at lines 522--522
 \TU/lmr/m/n/10 tentável Para Geração De
  []
 
 [13]
-Underfull \hbox (badness 6125) in paragraph at lines 517--517
+Underfull \hbox (badness 6125) in paragraph at lines 522--522
 []\TU/lmr/m/n/10 Desenvolvimento Tecnológico
  []
 
 
-Underfull \hbox (badness 4242) in paragraph at lines 517--517
+Underfull \hbox (badness 4242) in paragraph at lines 522--522
 \TU/lmr/m/n/10 Em Unidades Militares Da
  []
 
 
-Underfull \hbox (badness 4366) in paragraph at lines 517--517
+Underfull \hbox (badness 4366) in paragraph at lines 522--522
 []\TU/lmr/m/n/10 Formação De Pessoal Com
  []
 
 
-Underfull \hbox (badness 2285) in paragraph at lines 517--517
+Underfull \hbox (badness 2285) in paragraph at lines 522--522
 \TU/lmr/m/n/10 Saúde Gerados Pelo o Uso
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 517--517
+Underfull \hbox (badness 10000) in paragraph at lines 522--522
 []\TU/lmr/m/n/10 Implicações Do Ambiente
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 517--517
+Underfull \hbox (badness 10000) in paragraph at lines 522--522
 \TU/lmr/m/n/10 No Processo De Ensino-
  []
 
 [14]
-Underfull \hbox (badness 10000) in paragraph at lines 517--517
+Underfull \hbox (badness 10000) in paragraph at lines 522--522
 []\TU/lmr/m/n/10 Laboratório Multidisciplinar
  []
 
 
-Underfull \hbox (badness 3000) in paragraph at lines 517--517
+Underfull \hbox (badness 3000) in paragraph at lines 522--522
 \TU/lmr/m/n/10 De Estudos Da Linguagem:
  []
 
 
-Underfull \hbox (badness 1286) in paragraph at lines 517--517
+Underfull \hbox (badness 1286) in paragraph at lines 522--522
 \TU/lmr/m/n/10 neiro Como Eixo Integrador
  []
 
 
-Underfull \hbox (badness 2237) in paragraph at lines 517--517
+Underfull \hbox (badness 2237) in paragraph at lines 522--522
 []\TU/lmr/m/n/10 Levantamento e Análise So-
  []
 
 
-Underfull \hbox (badness 3826) in paragraph at lines 517--517
+Underfull \hbox (badness 3826) in paragraph at lines 522--522
 \TU/lmr/m/n/10 cioambiental Do Bairro De
  []
 
 
-Underfull \hbox (badness 1281) in paragraph at lines 517--517
+Underfull \hbox (badness 1281) in paragraph at lines 522--522
 \TU/lmr/m/n/10 loto Para Gestão, Produção
  []
 
 
-Underfull \hbox (badness 1057) in paragraph at lines 517--517
+Underfull \hbox (badness 1057) in paragraph at lines 522--522
 \TU/lmr/m/n/10 Microempreendedorismo Para
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 517--517
+Underfull \hbox (badness 10000) in paragraph at lines 522--522
 []\TU/lmr/m/n/10 Modelagem Numérica Da
  []
 
 
-Underfull \hbox (badness 2717) in paragraph at lines 517--517
+Underfull \hbox (badness 2717) in paragraph at lines 522--522
 \TU/lmr/m/n/10 Transferência De Calor Em
  []
 
 [15]
-Underfull \hbox (badness 1377) in paragraph at lines 517--517
+Underfull \hbox (badness 1377) in paragraph at lines 522--522
 []\TU/lmr/m/n/10 Mapeamento Etnobotânico e
  []
 
 
-Underfull \hbox (badness 1062) in paragraph at lines 517--517
+Underfull \hbox (badness 1062) in paragraph at lines 522--522
 \TU/lmr/m/n/10 Medicinais Em Comunidades
  []
 
 
-Underfull \hbox (badness 1708) in paragraph at lines 517--517
+Underfull \hbox (badness 1708) in paragraph at lines 522--522
 []\TU/lmr/m/n/10 Projeto Horizontes: Capital
  []
 
 
-Underfull \hbox (badness 2941) in paragraph at lines 517--517
+Underfull \hbox (badness 2941) in paragraph at lines 522--522
 []\TU/lmr/m/n/10 Segurança Do Trabalho Na
  []
 
 [16] [17]
-Overfull \hbox (3.09442pt too wide) in paragraph at lines 530--550
- [][] 
+Overfull \hbox (3.09442pt too wide) in alignment at lines 554--554
+[][][][][] 
  []
 
 [18
 
 ]
-Underfull \hbox (badness 1337) in paragraph at lines 602--602
+Underfull \hbox (badness 1337) in paragraph at lines 607--607
 []\TU/lmr/bx/n/10 EMPREENDEDORISMO E PLANO DE NEGÓ-
  []
 
 
-Underfull \hbox (badness 6658) in paragraph at lines 602--602
+Underfull \hbox (badness 6658) in paragraph at lines 607--607
 []\TU/lmr/bx/n/10 ASPECTOS BROMATOLÓGICOS E ANÁLISE
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 602--602
+Underfull \hbox (badness 10000) in paragraph at lines 607--607
 []\TU/lmr/bx/n/10 TECNOLOGIAS SOCIAIS: ABORDAGENS E
  []
 
 
-Underfull \hbox (badness 1337) in paragraph at lines 602--602
+Underfull \hbox (badness 1337) in paragraph at lines 607--607
 []\TU/lmr/bx/n/10 EMPREENDEDORISMO E PLANO DE NEGÓ-
  []
 
 
-Underfull \hbox (badness 6658) in paragraph at lines 602--602
+Underfull \hbox (badness 6658) in paragraph at lines 607--607
 []\TU/lmr/bx/n/10 ASPECTOS BROMATOLÓGICOS E ANÁLISE
  []
 
 [19
 
 ]
-Underfull \hbox (badness 10000) in paragraph at lines 602--602
+Underfull \hbox (badness 10000) in paragraph at lines 607--607
 []\TU/lmr/bx/n/10 TECNOLOGIAS SOCIAIS: ABORDAGENS E
  []
 
 [20]
-Underfull \hbox (badness 1337) in paragraph at lines 644--644
+Underfull \hbox (badness 1337) in paragraph at lines 649--649
 []\TU/lmr/bx/n/10 EMPREENDEDORISMO E PLANO DE NEGÓ-
  []
 
 
-Underfull \hbox (badness 1337) in paragraph at lines 644--644
+Underfull \hbox (badness 1337) in paragraph at lines 649--649
 []\TU/lmr/bx/n/10 EMPREENDEDORISMO E PLANO DE NEGÓ-
  []
 
 [21] [22]
-Overfull \hbox (1.66045pt too wide) in paragraph at lines 679--679
-[]\TU/lmr/bx/n/10 2017|  
+Overfull \hbox (1.66045pt too wide) in paragraph at lines 684--684
+[]|\TU/lmr/bx/n/10 2017|  
  []
 
 
-Overfull \hbox (1.66045pt too wide) in paragraph at lines 679--679
-[]\TU/lmr/bx/n/10 2018|  
+Overfull \hbox (1.66045pt too wide) in paragraph at lines 684--684
+[]|\TU/lmr/bx/n/10 2018|  
  []
 
 
-Overfull \hbox (1.66045pt too wide) in paragraph at lines 679--679
-[]\TU/lmr/bx/n/10 2019|  
+Overfull \hbox (1.66045pt too wide) in paragraph at lines 684--684
+[]|\TU/lmr/bx/n/10 2019|  
  []
 
 
-Overfull \hbox (1.66045pt too wide) in paragraph at lines 679--679
-[]\TU/lmr/bx/n/10 2020|  
+Overfull \hbox (1.66045pt too wide) in paragraph at lines 684--684
+[]|\TU/lmr/bx/n/10 2020|  
  []
 
 
-Overfull \hbox (15.0944pt too wide) in paragraph at lines 660--680
- [][] 
+Overfull \hbox (15.0944pt too wide) in alignment at lines 684--684
+[][][][][][] 
  []
 
 [23
 
 ]
-Overfull \hbox (15.0944pt too wide) in paragraph at lines 693--720
- [][] 
+Overfull \hbox (15.0944pt too wide) in alignment at lines 725--725
+[][][][][][] 
  []
 
 [24]
-Overfull \hbox (15.0944pt too wide) in paragraph at lines 729--747
- [][] 
+Overfull \hbox (15.0944pt too wide) in alignment at lines 753--753
+[][][][][][] 
  []
 
 [25]
-Overfull \hbox (1.66045pt too wide) in paragraph at lines 790--790
-[]\TU/lmr/bx/n/10 2017|  
+Overfull \hbox (1.66045pt too wide) in paragraph at lines 797--797
+[]|\TU/lmr/bx/n/10 2017|  
  []
 
 
-Overfull \hbox (1.66045pt too wide) in paragraph at lines 790--790
-[]\TU/lmr/bx/n/10 2018|  
+Overfull \hbox (1.66045pt too wide) in paragraph at lines 797--797
+[]|\TU/lmr/bx/n/10 2018|  
  []
 
 
-Overfull \hbox (1.66045pt too wide) in paragraph at lines 790--790
-[]\TU/lmr/bx/n/10 2019|  
+Overfull \hbox (1.66045pt too wide) in paragraph at lines 797--797
+[]|\TU/lmr/bx/n/10 2019|  
  []
 
 
-Overfull \hbox (1.66045pt too wide) in paragraph at lines 790--790
-[]\TU/lmr/bx/n/10 2020|  
+Overfull \hbox (1.66045pt too wide) in paragraph at lines 797--797
+[]|\TU/lmr/bx/n/10 2020|  
  []
 
 
-Overfull \hbox (15.0944pt too wide) in paragraph at lines 759--791
- [][] 
+Overfull \hbox (15.0944pt too wide) in alignment at lines 797--797
+[][][][][][] 
  []
 
-[26] [27
+[26]
+Underfull \hbox (badness 10000) in alignment at lines 840--840
+[][][][][] 
+ []
+
+[27
 
 ]
-Overfull \hbox (1.66045pt too wide) in paragraph at lines 875--875
-[]\TU/lmr/bx/n/10 2017|  
+Overfull \hbox (1.66045pt too wide) in paragraph at lines 882--882
+[]|\TU/lmr/bx/n/10 2017|  
  []
 
 
-Overfull \hbox (1.66045pt too wide) in paragraph at lines 875--875
-[]\TU/lmr/bx/n/10 2018|  
+Overfull \hbox (1.66045pt too wide) in paragraph at lines 882--882
+[]|\TU/lmr/bx/n/10 2018|  
  []
 
 
-Overfull \hbox (1.66045pt too wide) in paragraph at lines 875--875
-[]\TU/lmr/bx/n/10 2019|  
+Overfull \hbox (1.66045pt too wide) in paragraph at lines 882--882
+[]|\TU/lmr/bx/n/10 2019|  
  []
 
 
-Overfull \hbox (1.66045pt too wide) in paragraph at lines 875--875
-[]\TU/lmr/bx/n/10 2020|  
+Overfull \hbox (1.66045pt too wide) in paragraph at lines 882--882
+[]|\TU/lmr/bx/n/10 2020|  
+ []
+
+
+Underfull \hbox (badness 10000) in alignment at lines 882--882
+[][][][][][][]
  []
 
 [28
 
 ]
-Overfull \hbox (1.66045pt too wide) in paragraph at lines 910--910
-[]\TU/lmr/bx/n/10 2017|  
+Overfull \hbox (1.66045pt too wide) in paragraph at lines 917--917
+[]|\TU/lmr/bx/n/10 2017|  
  []
 
 
-Overfull \hbox (1.66045pt too wide) in paragraph at lines 910--910
-[]\TU/lmr/bx/n/10 2018|  
+Overfull \hbox (1.66045pt too wide) in paragraph at lines 917--917
+[]|\TU/lmr/bx/n/10 2018|  
  []
 
 
-Overfull \hbox (1.66045pt too wide) in paragraph at lines 910--910
-[]\TU/lmr/bx/n/10 2019|  
+Overfull \hbox (1.66045pt too wide) in paragraph at lines 917--917
+[]|\TU/lmr/bx/n/10 2019|  
  []
 
 
-Overfull \hbox (1.66045pt too wide) in paragraph at lines 910--910
-[]\TU/lmr/bx/n/10 2020|  
+Overfull \hbox (1.66045pt too wide) in paragraph at lines 917--917
+[]|\TU/lmr/bx/n/10 2020|  
+ []
+
+
+Underfull \hbox (badness 10000) in alignment at lines 917--917
+[][][][][][][]
  []
 
 [29]
-Overfull \hbox (1.66045pt too wide) in paragraph at lines 945--945
-[]\TU/lmr/bx/n/10 2017|  
+Overfull \hbox (1.66045pt too wide) in paragraph at lines 952--952
+[]|\TU/lmr/bx/n/10 2017|  
  []
 
 
-Overfull \hbox (1.66045pt too wide) in paragraph at lines 945--945
-[]\TU/lmr/bx/n/10 2018|  
+Overfull \hbox (1.66045pt too wide) in paragraph at lines 952--952
+[]|\TU/lmr/bx/n/10 2018|  
  []
 
 
-Overfull \hbox (1.66045pt too wide) in paragraph at lines 945--945
-[]\TU/lmr/bx/n/10 2019|  
+Overfull \hbox (1.66045pt too wide) in paragraph at lines 952--952
+[]|\TU/lmr/bx/n/10 2019|  
  []
 
 
-Overfull \hbox (1.66045pt too wide) in paragraph at lines 945--945
-[]\TU/lmr/bx/n/10 2020|  
+Overfull \hbox (1.66045pt too wide) in paragraph at lines 952--952
+[]|\TU/lmr/bx/n/10 2020|  
+ []
+
+
+Underfull \hbox (badness 10000) in alignment at lines 952--952
+[][][][][][][]
  []
 
 [30]
-Overfull \hbox (8.22627pt too wide) in paragraph at lines 968--968
+Overfull \hbox (8.22627pt too wide) in paragraph at lines 975--975
 []\TU/lmr/bx/n/10 Agência 
  []
 
 
-Overfull \hbox (7.27628pt too wide) in paragraph at lines 968--968
+Overfull \hbox (7.27628pt too wide) in paragraph at lines 975--975
 []\TU/lmr/m/n/10 FAPERJ 
  []
 
 
-Overfull \hbox (7.27628pt too wide) in paragraph at lines 968--968
+Overfull \hbox (7.27628pt too wide) in paragraph at lines 975--975
 []\TU/lmr/m/n/10 FAPERJ 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 968--968
+Underfull \hbox (badness 10000) in paragraph at lines 975--975
 \TU/lmr/m/n/10 tro Universitário Augusto
  []
 
 
-Overfull \hbox (8.22627pt too wide) in paragraph at lines 968--968
+Overfull \hbox (8.22627pt too wide) in paragraph at lines 975--975
 []\TU/lmr/bx/n/10 Agência 
  []
 
 
-Overfull \hbox (7.27628pt too wide) in paragraph at lines 968--968
+Overfull \hbox (7.27628pt too wide) in paragraph at lines 975--975
 []\TU/lmr/m/n/10 FAPERJ 
  []
 
 
-Overfull \hbox (7.27628pt too wide) in paragraph at lines 968--968
+Overfull \hbox (7.27628pt too wide) in paragraph at lines 975--975
 []\TU/lmr/m/n/10 FAPERJ 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 968--968
+Underfull \hbox (badness 10000) in paragraph at lines 975--975
 \TU/lmr/m/n/10 tro Universitário Augusto
  []
 
@@ -2819,846 +2841,1019 @@ Underfull \hbox (badness 10000) in paragraph at lines 968--968
 
 ] [32
 
-] [33] [34
+] [33]
+Underfull \hbox (badness 10000) in alignment at lines 1024--1024
+[][][][][][][][][][][][][]
+ []
+
+[34
 
 ] [35
 
 ] [36]
-Overfull \hbox (1.66045pt too wide) in paragraph at lines 1057--1057
-[]\TU/lmr/bx/n/10 2017|  
+Overfull \hbox (1.66045pt too wide) in paragraph at lines 1064--1064
+[]|\TU/lmr/bx/n/10 2017|  
  []
 
 
-Overfull \hbox (1.66045pt too wide) in paragraph at lines 1057--1057
-[]\TU/lmr/bx/n/10 2018|  
+Overfull \hbox (1.66045pt too wide) in paragraph at lines 1064--1064
+[]|\TU/lmr/bx/n/10 2018|  
  []
 
 
-Overfull \hbox (1.66045pt too wide) in paragraph at lines 1057--1057
-[]\TU/lmr/bx/n/10 2019|  
+Overfull \hbox (1.66045pt too wide) in paragraph at lines 1064--1064
+[]|\TU/lmr/bx/n/10 2019|  
  []
 
 
-Overfull \hbox (1.66045pt too wide) in paragraph at lines 1057--1057
-[]\TU/lmr/bx/n/10 2020|  
+Overfull \hbox (1.66045pt too wide) in paragraph at lines 1064--1064
+[]|\TU/lmr/bx/n/10 2020|  
+ []
+
+
+Underfull \hbox (badness 10000) in alignment at lines 1064--1064
+[][][][][][] 
  []
 
 [37
 
 ]
-Overfull \hbox (12.4192pt too wide) in paragraph at lines 1106--1106
+Overfull \hbox (12.4192pt too wide) in paragraph at lines 1113--1113
 []\TU/lmr/bx/n/10 PositiveLRC 
  []
 
 
-Overfull \hbox (12.4192pt too wide) in paragraph at lines 1106--1106
+Overfull \hbox (12.4192pt too wide) in paragraph at lines 1113--1113
 []\TU/lmr/bx/n/10 PositiveLRC 
  []
 
 [38]
-Overfull \hbox (12.4192pt too wide) in paragraph at lines 1124--1124
+Overfull \hbox (12.4192pt too wide) in paragraph at lines 1131--1131
 []\TU/lmr/bx/n/10 PositiveLRC 
  []
 
 
-Overfull \hbox (12.4192pt too wide) in paragraph at lines 1124--1124
+Overfull \hbox (12.4192pt too wide) in paragraph at lines 1131--1131
 []\TU/lmr/bx/n/10 PositiveLRC 
  []
 
 [39]
-Overfull \hbox (12.4192pt too wide) in paragraph at lines 1144--1144
+Overfull \hbox (12.4192pt too wide) in paragraph at lines 1151--1151
 []\TU/lmr/bx/n/10 PositiveLRC 
  []
 
 
-Overfull \hbox (12.4192pt too wide) in paragraph at lines 1144--1144
+Overfull \hbox (12.4192pt too wide) in paragraph at lines 1151--1151
 []\TU/lmr/bx/n/10 PositiveLRC 
  []
 
 [40]
-Overfull \hbox (1.66045pt too wide) in paragraph at lines 1174--1174
-[]\TU/lmr/bx/n/10 2017|  
+Overfull \hbox (1.66045pt too wide) in paragraph at lines 1181--1181
+[]|\TU/lmr/bx/n/10 2017|  
  []
 
 
-Overfull \hbox (1.66045pt too wide) in paragraph at lines 1174--1174
-[]\TU/lmr/bx/n/10 2018|  
+Overfull \hbox (1.66045pt too wide) in paragraph at lines 1181--1181
+[]|\TU/lmr/bx/n/10 2018|  
  []
 
 
-Overfull \hbox (1.66045pt too wide) in paragraph at lines 1174--1174
-[]\TU/lmr/bx/n/10 2019|  
+Overfull \hbox (1.66045pt too wide) in paragraph at lines 1181--1181
+[]|\TU/lmr/bx/n/10 2019|  
  []
 
 
-Overfull \hbox (1.66045pt too wide) in paragraph at lines 1174--1174
-[]\TU/lmr/bx/n/10 2020|  
+Overfull \hbox (1.66045pt too wide) in paragraph at lines 1181--1181
+[]|\TU/lmr/bx/n/10 2020|  
  []
 
 
-Overfull \hbox (1.66045pt too wide) in paragraph at lines 1193--1193
-[]\TU/lmr/bx/n/10 2017|  
+Underfull \hbox (badness 10000) in alignment at lines 1181--1181
+[][][][][][][]
  []
 
 
-Overfull \hbox (1.66045pt too wide) in paragraph at lines 1193--1193
-[]\TU/lmr/bx/n/10 2018|  
+Overfull \hbox (1.66045pt too wide) in paragraph at lines 1200--1200
+[]|\TU/lmr/bx/n/10 2017|  
  []
 
 
-Overfull \hbox (1.66045pt too wide) in paragraph at lines 1193--1193
-[]\TU/lmr/bx/n/10 2019|  
+Overfull \hbox (1.66045pt too wide) in paragraph at lines 1200--1200
+[]|\TU/lmr/bx/n/10 2018|  
  []
 
 
-Overfull \hbox (1.66045pt too wide) in paragraph at lines 1193--1193
-[]\TU/lmr/bx/n/10 2020|  
+Overfull \hbox (1.66045pt too wide) in paragraph at lines 1200--1200
+[]|\TU/lmr/bx/n/10 2019|  
  []
 
 
-Overfull \hbox (1.66045pt too wide) in paragraph at lines 1218--1218
-[]\TU/lmr/bx/n/10 2017|  
+Overfull \hbox (1.66045pt too wide) in paragraph at lines 1200--1200
+[]|\TU/lmr/bx/n/10 2020|  
  []
 
 
-Overfull \hbox (1.66045pt too wide) in paragraph at lines 1218--1218
-[]\TU/lmr/bx/n/10 2018|  
+Underfull \hbox (badness 10000) in alignment at lines 1200--1200
+[][][][][][][]
  []
 
 
-Overfull \hbox (1.66045pt too wide) in paragraph at lines 1218--1218
-[]\TU/lmr/bx/n/10 2019|  
+Overfull \hbox (1.66045pt too wide) in paragraph at lines 1225--1225
+[]|\TU/lmr/bx/n/10 2017|  
  []
 
 
-Overfull \hbox (1.66045pt too wide) in paragraph at lines 1218--1218
-[]\TU/lmr/bx/n/10 2020|  
+Overfull \hbox (1.66045pt too wide) in paragraph at lines 1225--1225
+[]|\TU/lmr/bx/n/10 2018|  
  []
 
 
-Overfull \hbox (1.66045pt too wide) in paragraph at lines 1234--1234
-[]\TU/lmr/bx/n/10 2017|  
+Overfull \hbox (1.66045pt too wide) in paragraph at lines 1225--1225
+[]|\TU/lmr/bx/n/10 2019|  
  []
 
 
-Overfull \hbox (1.66045pt too wide) in paragraph at lines 1234--1234
-[]\TU/lmr/bx/n/10 2018|  
+Overfull \hbox (1.66045pt too wide) in paragraph at lines 1225--1225
+[]|\TU/lmr/bx/n/10 2020|  
  []
 
 
-Overfull \hbox (1.66045pt too wide) in paragraph at lines 1234--1234
-[]\TU/lmr/bx/n/10 2019|  
+Underfull \hbox (badness 10000) in alignment at lines 1225--1225
+[][][][][][][]
  []
 
 
-Overfull \hbox (1.66045pt too wide) in paragraph at lines 1234--1234
-[]\TU/lmr/bx/n/10 2020|  
+Overfull \hbox (1.66045pt too wide) in paragraph at lines 1241--1241
+[]|\TU/lmr/bx/n/10 2017|  
+ []
+
+
+Overfull \hbox (1.66045pt too wide) in paragraph at lines 1241--1241
+[]|\TU/lmr/bx/n/10 2018|  
+ []
+
+
+Overfull \hbox (1.66045pt too wide) in paragraph at lines 1241--1241
+[]|\TU/lmr/bx/n/10 2019|  
+ []
+
+
+Overfull \hbox (1.66045pt too wide) in paragraph at lines 1241--1241
+[]|\TU/lmr/bx/n/10 2020|  
+ []
+
+
+Underfull \hbox (badness 10000) in alignment at lines 1241--1241
+[][][][][][][]
  []
 
 [41
 
 ]
-Overfull \hbox (1.66045pt too wide) in paragraph at lines 1267--1267
-[]\TU/lmr/bx/n/10 2017|  
+Overfull \hbox (1.66045pt too wide) in paragraph at lines 1274--1274
+[]|\TU/lmr/bx/n/10 2017|  
  []
 
 
-Overfull \hbox (1.66045pt too wide) in paragraph at lines 1267--1267
-[]\TU/lmr/bx/n/10 2018|  
+Overfull \hbox (1.66045pt too wide) in paragraph at lines 1274--1274
+[]|\TU/lmr/bx/n/10 2018|  
  []
 
 
-Overfull \hbox (1.66045pt too wide) in paragraph at lines 1267--1267
-[]\TU/lmr/bx/n/10 2019|  
+Overfull \hbox (1.66045pt too wide) in paragraph at lines 1274--1274
+[]|\TU/lmr/bx/n/10 2019|  
  []
 
 
-Overfull \hbox (1.66045pt too wide) in paragraph at lines 1267--1267
-[]\TU/lmr/bx/n/10 2020|  
+Overfull \hbox (1.66045pt too wide) in paragraph at lines 1274--1274
+[]|\TU/lmr/bx/n/10 2020|  
  []
 
 
-Overfull \hbox (1.66045pt too wide) in paragraph at lines 1287--1287
-[]\TU/lmr/bx/n/10 2017|  
+Underfull \hbox (badness 10000) in alignment at lines 1274--1274
+[][][][][][][]
  []
 
 
-Overfull \hbox (1.66045pt too wide) in paragraph at lines 1287--1287
-[]\TU/lmr/bx/n/10 2018|  
+Overfull \hbox (1.66045pt too wide) in paragraph at lines 1294--1294
+[]|\TU/lmr/bx/n/10 2017|  
  []
 
 
-Overfull \hbox (1.66045pt too wide) in paragraph at lines 1287--1287
-[]\TU/lmr/bx/n/10 2019|  
+Overfull \hbox (1.66045pt too wide) in paragraph at lines 1294--1294
+[]|\TU/lmr/bx/n/10 2018|  
  []
 
 
-Overfull \hbox (1.66045pt too wide) in paragraph at lines 1287--1287
-[]\TU/lmr/bx/n/10 2020|  
+Overfull \hbox (1.66045pt too wide) in paragraph at lines 1294--1294
+[]|\TU/lmr/bx/n/10 2019|  
  []
 
 
-Overfull \hbox (1.66045pt too wide) in paragraph at lines 1303--1303
-[]\TU/lmr/bx/n/10 2017|  
+Overfull \hbox (1.66045pt too wide) in paragraph at lines 1294--1294
+[]|\TU/lmr/bx/n/10 2020|  
  []
 
 
-Overfull \hbox (1.66045pt too wide) in paragraph at lines 1303--1303
-[]\TU/lmr/bx/n/10 2018|  
+Underfull \hbox (badness 10000) in alignment at lines 1294--1294
+[][][][][][][]
  []
 
 
-Overfull \hbox (1.66045pt too wide) in paragraph at lines 1303--1303
-[]\TU/lmr/bx/n/10 2019|  
+Overfull \hbox (1.66045pt too wide) in paragraph at lines 1310--1310
+[]|\TU/lmr/bx/n/10 2017|  
  []
 
 
-Overfull \hbox (1.66045pt too wide) in paragraph at lines 1303--1303
-[]\TU/lmr/bx/n/10 2020|  
+Overfull \hbox (1.66045pt too wide) in paragraph at lines 1310--1310
+[]|\TU/lmr/bx/n/10 2018|  
+ []
+
+
+Overfull \hbox (1.66045pt too wide) in paragraph at lines 1310--1310
+[]|\TU/lmr/bx/n/10 2019|  
+ []
+
+
+Overfull \hbox (1.66045pt too wide) in paragraph at lines 1310--1310
+[]|\TU/lmr/bx/n/10 2020|  
+ []
+
+
+Underfull \hbox (badness 10000) in alignment at lines 1310--1310
+[][][][][][][]
  []
 
 [42]
-Overfull \hbox (1.66045pt too wide) in paragraph at lines 1334--1334
-[]\TU/lmr/bx/n/10 2017|  
+Overfull \hbox (1.66045pt too wide) in paragraph at lines 1341--1341
+[]|\TU/lmr/bx/n/10 2017|  
  []
 
 
-Overfull \hbox (1.66045pt too wide) in paragraph at lines 1334--1334
-[]\TU/lmr/bx/n/10 2018|  
+Overfull \hbox (1.66045pt too wide) in paragraph at lines 1341--1341
+[]|\TU/lmr/bx/n/10 2018|  
  []
 
 
-Overfull \hbox (1.66045pt too wide) in paragraph at lines 1334--1334
-[]\TU/lmr/bx/n/10 2019|  
+Overfull \hbox (1.66045pt too wide) in paragraph at lines 1341--1341
+[]|\TU/lmr/bx/n/10 2019|  
  []
 
 
-Overfull \hbox (1.66045pt too wide) in paragraph at lines 1334--1334
-[]\TU/lmr/bx/n/10 2020|  
+Overfull \hbox (1.66045pt too wide) in paragraph at lines 1341--1341
+[]|\TU/lmr/bx/n/10 2020|  
  []
 
 
-Overfull \hbox (1.66045pt too wide) in paragraph at lines 1353--1353
-[]\TU/lmr/bx/n/10 2017|  
+Underfull \hbox (badness 10000) in alignment at lines 1341--1341
+[][][][][][][]
  []
 
 
-Overfull \hbox (1.66045pt too wide) in paragraph at lines 1353--1353
-[]\TU/lmr/bx/n/10 2018|  
+Overfull \hbox (1.66045pt too wide) in paragraph at lines 1360--1360
+[]|\TU/lmr/bx/n/10 2017|  
  []
 
 
-Overfull \hbox (1.66045pt too wide) in paragraph at lines 1353--1353
-[]\TU/lmr/bx/n/10 2019|  
+Overfull \hbox (1.66045pt too wide) in paragraph at lines 1360--1360
+[]|\TU/lmr/bx/n/10 2018|  
  []
 
 
-Overfull \hbox (1.66045pt too wide) in paragraph at lines 1353--1353
-[]\TU/lmr/bx/n/10 2020|  
+Overfull \hbox (1.66045pt too wide) in paragraph at lines 1360--1360
+[]|\TU/lmr/bx/n/10 2019|  
  []
 
 
-Overfull \hbox (1.66045pt too wide) in paragraph at lines 1369--1369
-[]\TU/lmr/bx/n/10 2017|  
+Overfull \hbox (1.66045pt too wide) in paragraph at lines 1360--1360
+[]|\TU/lmr/bx/n/10 2020|  
  []
 
 
-Overfull \hbox (1.66045pt too wide) in paragraph at lines 1369--1369
-[]\TU/lmr/bx/n/10 2018|  
+Underfull \hbox (badness 10000) in alignment at lines 1360--1360
+[][][][][][][]
  []
 
 
-Overfull \hbox (1.66045pt too wide) in paragraph at lines 1369--1369
-[]\TU/lmr/bx/n/10 2019|  
+Overfull \hbox (1.66045pt too wide) in paragraph at lines 1376--1376
+[]|\TU/lmr/bx/n/10 2017|  
  []
 
 
-Overfull \hbox (1.66045pt too wide) in paragraph at lines 1369--1369
-[]\TU/lmr/bx/n/10 2020|  
+Overfull \hbox (1.66045pt too wide) in paragraph at lines 1376--1376
+[]|\TU/lmr/bx/n/10 2018|  
+ []
+
+
+Overfull \hbox (1.66045pt too wide) in paragraph at lines 1376--1376
+[]|\TU/lmr/bx/n/10 2019|  
+ []
+
+
+Overfull \hbox (1.66045pt too wide) in paragraph at lines 1376--1376
+[]|\TU/lmr/bx/n/10 2020|  
+ []
+
+
+Underfull \hbox (badness 10000) in alignment at lines 1376--1376
+[][][][][][][]
  []
 
 [43]
-Overfull \hbox (1.66045pt too wide) in paragraph at lines 1398--1398
-[]\TU/lmr/bx/n/10 2017|  
+Overfull \hbox (1.66045pt too wide) in paragraph at lines 1405--1405
+[]|\TU/lmr/bx/n/10 2017|  
  []
 
 
-Overfull \hbox (1.66045pt too wide) in paragraph at lines 1398--1398
-[]\TU/lmr/bx/n/10 2018|  
+Overfull \hbox (1.66045pt too wide) in paragraph at lines 1405--1405
+[]|\TU/lmr/bx/n/10 2018|  
  []
 
 
-Overfull \hbox (1.66045pt too wide) in paragraph at lines 1398--1398
-[]\TU/lmr/bx/n/10 2019|  
+Overfull \hbox (1.66045pt too wide) in paragraph at lines 1405--1405
+[]|\TU/lmr/bx/n/10 2019|  
  []
 
 
-Overfull \hbox (1.66045pt too wide) in paragraph at lines 1398--1398
-[]\TU/lmr/bx/n/10 2020|  
+Overfull \hbox (1.66045pt too wide) in paragraph at lines 1405--1405
+[]|\TU/lmr/bx/n/10 2020|  
  []
 
 
-Overfull \hbox (15.0944pt too wide) in paragraph at lines 1382--1399
- [][] 
+Overfull \hbox (15.0944pt too wide) in alignment at lines 1405--1405
+[][][][][][] 
  []
 
 [44] [45]
-Overfull \hbox (1.66045pt too wide) in paragraph at lines 1449--1449
-[]\TU/lmr/bx/n/10 2017|  
+Overfull \hbox (1.66045pt too wide) in paragraph at lines 1456--1456
+[]|\TU/lmr/bx/n/10 2017|  
  []
 
 
-Overfull \hbox (1.66045pt too wide) in paragraph at lines 1449--1449
-[]\TU/lmr/bx/n/10 2018|  
+Overfull \hbox (1.66045pt too wide) in paragraph at lines 1456--1456
+[]|\TU/lmr/bx/n/10 2018|  
  []
 
 
-Overfull \hbox (1.66045pt too wide) in paragraph at lines 1449--1449
-[]\TU/lmr/bx/n/10 2019|  
+Overfull \hbox (1.66045pt too wide) in paragraph at lines 1456--1456
+[]|\TU/lmr/bx/n/10 2019|  
  []
 
 
-Overfull \hbox (1.66045pt too wide) in paragraph at lines 1449--1449
-[]\TU/lmr/bx/n/10 2020|  
+Overfull \hbox (1.66045pt too wide) in paragraph at lines 1456--1456
+[]|\TU/lmr/bx/n/10 2020|  
+ []
+
+
+Underfull \hbox (badness 10000) in alignment at lines 1456--1456
+[][][][][][][]
  []
 
 [46]
-Overfull \hbox (31.17876pt too wide) in paragraph at lines 1468--1480
- [][] 
+Overfull \hbox (31.17876pt too wide) in alignment at lines 1486--1486
+[][][][][][][][][] 
  []
 
 [47
 
 ]
-Overfull \hbox (1.77951pt too wide) in paragraph at lines 1520--1520
-[]\TU/lmr/bx/n/10 2017/1|  
+Overfull \hbox (1.77951pt too wide) in paragraph at lines 1527--1527
+[]|\TU/lmr/bx/n/10 2017/1|  
  []
 
 
-Overfull \hbox (1.77951pt too wide) in paragraph at lines 1520--1520
-[]\TU/lmr/bx/n/10 2017/2|  
+Overfull \hbox (1.77951pt too wide) in paragraph at lines 1527--1527
+[]|\TU/lmr/bx/n/10 2017/2|  
  []
 
 
-Overfull \hbox (1.77951pt too wide) in paragraph at lines 1520--1520
-[]\TU/lmr/bx/n/10 2018/1|  
+Overfull \hbox (1.77951pt too wide) in paragraph at lines 1527--1527
+[]|\TU/lmr/bx/n/10 2018/1|  
  []
 
 
-Overfull \hbox (1.77951pt too wide) in paragraph at lines 1520--1520
-[]\TU/lmr/bx/n/10 2018/2|  
+Overfull \hbox (1.77951pt too wide) in paragraph at lines 1527--1527
+[]|\TU/lmr/bx/n/10 2018/2|  
  []
 
 
-Overfull \hbox (1.77951pt too wide) in paragraph at lines 1520--1520
-[]\TU/lmr/bx/n/10 2019/1|  
+Overfull \hbox (1.77951pt too wide) in paragraph at lines 1527--1527
+[]|\TU/lmr/bx/n/10 2019/1|  
  []
 
 
-Overfull \hbox (1.77951pt too wide) in paragraph at lines 1520--1520
-[]\TU/lmr/bx/n/10 2019/2|  
+Overfull \hbox (1.77951pt too wide) in paragraph at lines 1527--1527
+[]|\TU/lmr/bx/n/10 2019/2|  
  []
 
 
-Overfull \hbox (1.77951pt too wide) in paragraph at lines 1520--1520
-[]\TU/lmr/bx/n/10 2020/1|  
+Overfull \hbox (1.77951pt too wide) in paragraph at lines 1527--1527
+[]|\TU/lmr/bx/n/10 2020/1|  
  []
 
 
-Overfull \hbox (1.77951pt too wide) in paragraph at lines 1520--1520
-[]\TU/lmr/bx/n/10 2020/2|  
+Overfull \hbox (1.77951pt too wide) in paragraph at lines 1527--1527
+[]|\TU/lmr/bx/n/10 2020/2|  
  []
 
 
-Overfull \hbox (31.1762pt too wide) in paragraph at lines 1489--1521
- [][] 
+Overfull \hbox (31.1762pt too wide) in alignment at lines 1527--1527
+[][][][][][][][][] 
  []
 
 [48]
-Overfull \hbox (1.77951pt too wide) in paragraph at lines 1555--1555
-[]\TU/lmr/bx/n/10 2017/1|  
+Overfull \hbox (1.77951pt too wide) in paragraph at lines 1562--1562
+[]|\TU/lmr/bx/n/10 2017/1|  
  []
 
 
-Overfull \hbox (1.77951pt too wide) in paragraph at lines 1555--1555
-[]\TU/lmr/bx/n/10 2017/2|  
+Overfull \hbox (1.77951pt too wide) in paragraph at lines 1562--1562
+[]|\TU/lmr/bx/n/10 2017/2|  
  []
 
 
-Overfull \hbox (1.77951pt too wide) in paragraph at lines 1555--1555
-[]\TU/lmr/bx/n/10 2018/1|  
+Overfull \hbox (1.77951pt too wide) in paragraph at lines 1562--1562
+[]|\TU/lmr/bx/n/10 2018/1|  
  []
 
 
-Overfull \hbox (1.77951pt too wide) in paragraph at lines 1555--1555
-[]\TU/lmr/bx/n/10 2018/2|  
+Overfull \hbox (1.77951pt too wide) in paragraph at lines 1562--1562
+[]|\TU/lmr/bx/n/10 2018/2|  
  []
 
 
-Overfull \hbox (1.77951pt too wide) in paragraph at lines 1555--1555
-[]\TU/lmr/bx/n/10 2019/1|  
+Overfull \hbox (1.77951pt too wide) in paragraph at lines 1562--1562
+[]|\TU/lmr/bx/n/10 2019/1|  
  []
 
 
-Overfull \hbox (1.77951pt too wide) in paragraph at lines 1555--1555
-[]\TU/lmr/bx/n/10 2019/2|  
+Overfull \hbox (1.77951pt too wide) in paragraph at lines 1562--1562
+[]|\TU/lmr/bx/n/10 2019/2|  
  []
 
 
-Overfull \hbox (1.77951pt too wide) in paragraph at lines 1555--1555
-[]\TU/lmr/bx/n/10 2020/1|  
+Overfull \hbox (1.77951pt too wide) in paragraph at lines 1562--1562
+[]|\TU/lmr/bx/n/10 2020/1|  
  []
 
 
-Overfull \hbox (1.77951pt too wide) in paragraph at lines 1555--1555
-[]\TU/lmr/bx/n/10 2020/2|  
+Overfull \hbox (1.77951pt too wide) in paragraph at lines 1562--1562
+[]|\TU/lmr/bx/n/10 2020/2|  
  []
 
 
-Overfull \hbox (31.1762pt too wide) in paragraph at lines 1530--1556
- [][] 
+Overfull \hbox (31.1762pt too wide) in alignment at lines 1562--1562
+[][][][][][][][][] 
  []
 
 [49]
-Overfull \hbox (1.66045pt too wide) in paragraph at lines 1595--1595
-[]\TU/lmr/bx/n/10 2017|  
+Overfull \hbox (1.66045pt too wide) in paragraph at lines 1602--1602
+[]|\TU/lmr/bx/n/10 2017|  
  []
 
 
-Overfull \hbox (1.66045pt too wide) in paragraph at lines 1595--1595
-[]\TU/lmr/bx/n/10 2018|  
+Overfull \hbox (1.66045pt too wide) in paragraph at lines 1602--1602
+[]|\TU/lmr/bx/n/10 2018|  
  []
 
 
-Overfull \hbox (1.66045pt too wide) in paragraph at lines 1595--1595
-[]\TU/lmr/bx/n/10 2019|  
+Overfull \hbox (1.66045pt too wide) in paragraph at lines 1602--1602
+[]|\TU/lmr/bx/n/10 2019|  
  []
 
 
-Overfull \hbox (1.66045pt too wide) in paragraph at lines 1595--1595
-[]\TU/lmr/bx/n/10 2020|  
+Overfull \hbox (1.66045pt too wide) in paragraph at lines 1602--1602
+[]|\TU/lmr/bx/n/10 2020|  
  []
 
 
-Overfull \hbox (15.0944pt too wide) in paragraph at lines 1570--1596
- [][] 
+Overfull \hbox (15.0944pt too wide) in alignment at lines 1602--1602
+[][][][][][] 
  []
 
 [50
 
 ]
-Underfull \hbox (badness 10000) in paragraph at lines 1632--1632
+Underfull \hbox (badness 10000) in paragraph at lines 1639--1639
 []\TU/lmr/bx/n/10 Estado, Soci-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1632--1632
+Underfull \hbox (badness 10000) in paragraph at lines 1639--1639
 \TU/lmr/bx/n/10 edade E De-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1632--1632
+Underfull \hbox (badness 10000) in paragraph at lines 1639--1639
 \TU/lmr/bx/n/10 senvolvimento
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1632--1632
+Underfull \hbox (badness 10000) in paragraph at lines 1639--1639
 []\TU/lmr/bx/n/10 Estado, Soci-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1632--1632
+Underfull \hbox (badness 10000) in paragraph at lines 1639--1639
 \TU/lmr/bx/n/10 edade E De-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1632--1632
+Underfull \hbox (badness 10000) in paragraph at lines 1639--1639
 \TU/lmr/bx/n/10 senvolvimento
  []
 
 
-Underfull \hbox (badness 1259) in paragraph at lines 1632--1632
+Underfull \hbox (badness 1259) in paragraph at lines 1639--1639
 \TU/lmr/bx/n/10 Local | Estado,
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1632--1632
+Underfull \hbox (badness 10000) in paragraph at lines 1639--1639
 \TU/lmr/bx/n/10 senvolvimento
  []
 
 
-Underfull \hbox (badness 4595) in paragraph at lines 1632--1632
+Underfull \hbox (badness 4595) in paragraph at lines 1639--1639
 []\TU/lmr/bx/n/10 Lucio Fabio Cassiano Nasci-
  []
 
 
-Underfull \hbox (badness 1521) in paragraph at lines 1632--1632
+Underfull \hbox (badness 1521) in paragraph at lines 1639--1639
 []\TU/lmr/bx/n/10 Silvia Conceicao Reis Pereira
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1632--1632
+Underfull \hbox (badness 10000) in paragraph at lines 1639--1639
 []\TU/lmr/bx/n/10 Estado, Soci-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1632--1632
+Underfull \hbox (badness 10000) in paragraph at lines 1639--1639
 \TU/lmr/bx/n/10 edade E De-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1632--1632
+Underfull \hbox (badness 10000) in paragraph at lines 1639--1639
 \TU/lmr/bx/n/10 senvolvimento
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1632--1632
+Underfull \hbox (badness 10000) in paragraph at lines 1639--1639
 []\TU/lmr/bx/n/10 Estado, Soci-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1632--1632
+Underfull \hbox (badness 10000) in paragraph at lines 1639--1639
 \TU/lmr/bx/n/10 edade E De-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1632--1632
+Underfull \hbox (badness 10000) in paragraph at lines 1639--1639
 \TU/lmr/bx/n/10 senvolvimento
  []
 
 
-Underfull \hbox (badness 1259) in paragraph at lines 1632--1632
+Underfull \hbox (badness 1259) in paragraph at lines 1639--1639
 \TU/lmr/bx/n/10 Local | Estado,
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1632--1632
+Underfull \hbox (badness 10000) in paragraph at lines 1639--1639
 \TU/lmr/bx/n/10 senvolvimento
  []
 
 
-Underfull \hbox (badness 4595) in paragraph at lines 1632--1632
+Underfull \hbox (badness 4595) in paragraph at lines 1639--1639
 []\TU/lmr/bx/n/10 Lucio Fabio Cassiano Nasci-
  []
 
 
-Underfull \hbox (badness 1521) in paragraph at lines 1632--1632
+Underfull \hbox (badness 1521) in paragraph at lines 1639--1639
 []\TU/lmr/bx/n/10 Silvia Conceicao Reis Pereira
  []
 
 [51
 
 ]
-Overfull \hbox (31.17657pt too wide) in paragraph at lines 1645--1676
- [][] 
+Overfull \hbox (31.17657pt too wide) in alignment at lines 1682--1682
+[][][][][][][][][] 
  []
 
 [52
 
 
-] [53] [54
+]
+Underfull \hbox (badness 10000) in alignment at lines 1721--1721
+[][][][][] 
+ []
+
+[53]
+Underfull \hbox (badness 10000) in alignment at lines 1766--1766
+[][][][][][][][][] 
+ []
+
+[54
 
 
-] [55]
-Overfull \hbox (12.64723pt too wide) in paragraph at lines 1806--1834
- [][] 
+]
+Underfull \hbox (badness 10000) in alignment at lines 1803--1803
+[][][][][][][][][] 
+ []
+
+[55]
+Overfull \hbox (12.64723pt too wide) in alignment at lines 1840--1840
+[][][][][][] 
  []
 
 [56] [57
 
 ] [58]
-Overfull \hbox (1.66045pt too wide) in paragraph at lines 1910--1910
-[]\TU/lmr/bx/n/10 2017|  
+Overfull \hbox (1.66045pt too wide) in paragraph at lines 1917--1917
+[]|\TU/lmr/bx/n/10 2017|  
  []
 
 
-Overfull \hbox (1.66045pt too wide) in paragraph at lines 1910--1910
-[]\TU/lmr/bx/n/10 2018|  
+Overfull \hbox (1.66045pt too wide) in paragraph at lines 1917--1917
+[]|\TU/lmr/bx/n/10 2018|  
  []
 
 
-Overfull \hbox (1.66045pt too wide) in paragraph at lines 1910--1910
-[]\TU/lmr/bx/n/10 2019|  
+Overfull \hbox (1.66045pt too wide) in paragraph at lines 1917--1917
+[]|\TU/lmr/bx/n/10 2019|  
  []
 
 
-Overfull \hbox (1.66045pt too wide) in paragraph at lines 1910--1910
-[]\TU/lmr/bx/n/10 2020|  
+Overfull \hbox (1.66045pt too wide) in paragraph at lines 1917--1917
+[]|\TU/lmr/bx/n/10 2020|  
  []
 
 
-Overfull \hbox (27.09439pt too wide) in paragraph at lines 1861--1911
- [][] 
+Overfull \hbox (27.09439pt too wide) in alignment at lines 1917--1917
+[][][][][][][] 
  []
 
 [59]
-Overfull \hbox (15.09442pt too wide) in paragraph at lines 1924--1976
- [][] 
+Overfull \hbox (15.09442pt too wide) in alignment at lines 1984--1984
+[][][][][][] 
  []
 
 [60] [61
 
 ] [62] [63]
-Underfull \hbox (badness 2932) in paragraph at lines 2081--2081
+Underfull \hbox (badness 2932) in paragraph at lines 2090--2090
 \TU/lmr/m/n/10 tes For The Treatment Of Doxorubicin-
  []
 
 
-Underfull \hbox (badness 2310) in paragraph at lines 2081--2081
+Underfull \hbox (badness 2310) in paragraph at lines 2090--2090
 []\TU/lmr/m/n/10 Caranan Fiber From Mauritiella Armata
  []
 
 
-Underfull \hbox (badness 2368) in paragraph at lines 2081--2081
+Underfull \hbox (badness 2368) in paragraph at lines 2090--2090
 \TU/lmr/m/n/10 Natural Fabric Reinforced Epoxy Matrix
  []
 
 
-Underfull \hbox (badness 2932) in paragraph at lines 2081--2081
+Underfull \hbox (badness 2932) in paragraph at lines 2090--2090
 \TU/lmr/m/n/10 tes For The Treatment Of Doxorubicin-
  []
 
 
-Underfull \hbox (badness 2310) in paragraph at lines 2081--2081
+Underfull \hbox (badness 2310) in paragraph at lines 2090--2090
 []\TU/lmr/m/n/10 Caranan Fiber From Mauritiella Armata
  []
 
 
-Underfull \hbox (badness 2368) in paragraph at lines 2081--2081
+Underfull \hbox (badness 2368) in paragraph at lines 2090--2090
 \TU/lmr/m/n/10 Natural Fabric Reinforced Epoxy Matrix
  []
 
 [64] [65] [66]
-Overfull \hbox (17.5824pt too wide) in paragraph at lines 2157--2157
+Overfull \hbox (17.5824pt too wide) in paragraph at lines 2166--2166
 []\TU/lmr/bx/n/10 YouTube/Vimeo 
  []
 
 
-Overfull \hbox (17.5824pt too wide) in paragraph at lines 2157--2157
+Overfull \hbox (17.5824pt too wide) in paragraph at lines 2166--2166
 []\TU/lmr/bx/n/10 YouTube/Vimeo 
  []
 
 [67] [68]
-Underfull \hbox (badness 1472) in paragraph at lines 2209--2209
+Underfull \hbox (badness 1472) in paragraph at lines 2220--2220
 []\TU/lmr/m/n/10 Microwave Assisted Organic Synthesis Of
  []
 
 
-Underfull \hbox (badness 2932) in paragraph at lines 2209--2209
+Underfull \hbox (badness 2932) in paragraph at lines 2220--2220
 \TU/lmr/m/n/10 tes For The Treatment Of Doxorubicin-
  []
 
 
-Underfull \hbox (badness 1472) in paragraph at lines 2209--2209
+Underfull \hbox (badness 1472) in paragraph at lines 2220--2220
 []\TU/lmr/m/n/10 Microwave Assisted Organic Synthesis Of
  []
 
 
-Underfull \hbox (badness 2932) in paragraph at lines 2209--2209
+Underfull \hbox (badness 2932) in paragraph at lines 2220--2220
 \TU/lmr/m/n/10 tes For The Treatment Of Doxorubicin-
  []
 
 [69]
-Underfull \hbox (badness 2932) in paragraph at lines 2238--2238
-\TU/lmr/m/n/10 tes For The Treatment Of Doxorubicin-
- []
-
-
-Underfull \hbox (badness 1472) in paragraph at lines 2238--2238
+Underfull \hbox (badness 1472) in paragraph at lines 2249--2249
 []\TU/lmr/m/n/10 Microwave Assisted Organic Synthesis Of
  []
 
 
-Underfull \hbox (badness 2932) in paragraph at lines 2238--2238
+Underfull \hbox (badness 2932) in paragraph at lines 2249--2249
 \TU/lmr/m/n/10 tes For The Treatment Of Doxorubicin-
  []
 
 
-Underfull \hbox (badness 1472) in paragraph at lines 2238--2238
+Underfull \hbox (badness 1472) in paragraph at lines 2249--2249
 []\TU/lmr/m/n/10 Microwave Assisted Organic Synthesis Of
  []
 
-[70] [71
+
+Underfull \hbox (badness 2932) in paragraph at lines 2249--2249
+\TU/lmr/m/n/10 tes For The Treatment Of Doxorubicin-
+ []
+
+[70]
+Underfull \hbox (badness 2932) in paragraph at lines 2278--2278
+\TU/lmr/m/n/10 tes For The Treatment Of Doxorubicin-
+ []
+
+
+Underfull \hbox (badness 1472) in paragraph at lines 2278--2278
+[]\TU/lmr/m/n/10 Microwave Assisted Organic Synthesis Of
+ []
+
+
+Underfull \hbox (badness 2932) in paragraph at lines 2278--2278
+\TU/lmr/m/n/10 tes For The Treatment Of Doxorubicin-
+ []
+
+
+Underfull \hbox (badness 1472) in paragraph at lines 2278--2278
+[]\TU/lmr/m/n/10 Microwave Assisted Organic Synthesis Of
+ []
+
+[71]
+File: autoavaliacao-2017-2020_files/figure-latex/3-2-2-sintese-ods-1.png Graphi
+c file (type bmp)
+<autoavaliacao-2017-2020_files/figure-latex/3-2-2-sintese-ods-1.png>
+LaTeX Font Info:    Font shape `TU/latinmodern-math.otf(1)/m/n' will be
+(Font)              scaled to size 9.0pt on input line 2334.
+LaTeX Font Info:    Font shape `TU/latinmodern-math.otf(1)/m/n' will be
+(Font)              scaled to size 6.0pt on input line 2334.
+LaTeX Font Info:    Font shape `TU/latinmodern-math.otf(2)/m/n' will be
+(Font)              scaled to size 9.00082pt on input line 2334.
+LaTeX Font Info:    Font shape `TU/latinmodern-math.otf(2)/m/n' will be
+(Font)              scaled to size 6.00055pt on input line 2334.
+LaTeX Font Info:    Font shape `TU/latinmodern-math.otf(3)/m/n' will be
+(Font)              scaled to size 8.99904pt on input line 2334.
+LaTeX Font Info:    Font shape `TU/latinmodern-math.otf(3)/m/n' will be
+(Font)              scaled to size 5.99936pt on input line 2334.
+[72
+
+
+] [73
+
+] [74
 
 ]
+Underfull \hbox (badness 1622) in paragraph at lines 2429--2429
+[]\TU/lmr/m/n/10 ESTADO, SOCIEDADE E DE-
+ []
+
+
+Underfull \hbox (badness 1622) in paragraph at lines 2429--2429
+[]\TU/lmr/m/n/10 ESTADO, SOCIEDADE E DE-
+ []
+
+[75]
+Underfull \hbox (badness 1622) in paragraph at lines 2451--2451
+[]\TU/lmr/m/n/10 ESTADO, SOCIEDADE E DE-
+ []
+
+
+Underfull \hbox (badness 1622) in paragraph at lines 2451--2451
+[]\TU/lmr/m/n/10 ESTADO, SOCIEDADE E DE-
+ []
+
+
+Underfull \hbox (badness 1622) in paragraph at lines 2451--2451
+[]\TU/lmr/m/n/10 ESTADO, SOCIEDADE E DE-
+ []
+
+
+Underfull \hbox (badness 1622) in paragraph at lines 2451--2451
+[]\TU/lmr/m/n/10 ESTADO, SOCIEDADE E DE-
+ []
+
+[76]
+Underfull \hbox (badness 1622) in paragraph at lines 2472--2472
+[]\TU/lmr/m/n/10 ESTADO, SOCIEDADE E DE-
+ []
+
+
+Underfull \hbox (badness 3260) in paragraph at lines 2472--2472
+[]\TU/lmr/m/n/10 SYSTEMIC SCLEROSIS: ASSOCIATION BETWEEN PHYSI-
+ []
+
+
+Underfull \hbox (badness 1622) in paragraph at lines 2472--2472
+[]\TU/lmr/m/n/10 ESTADO, SOCIEDADE E DE-
+ []
+
+
+Underfull \hbox (badness 3260) in paragraph at lines 2472--2472
+[]\TU/lmr/m/n/10 SYSTEMIC SCLEROSIS: ASSOCIATION BETWEEN PHYSI-
+ []
+
+[77]
 File: site.png Graphic file (type bmp)
 <site.png>
-[72]
-File: observatorio.png Graphic file (type bmp)
-<observatorio.png>
-[73]
-Underfull \hbox (badness 10000) in paragraph at lines 2329--2329
-[]\TU/lmr/m/n/10 Co-Autor, Examinador Ex-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 2329--2329
-[]\TU/lmr/m/n/10 Co-Autor, Examinador Ex-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 2329--2329
-[]\TU/lmr/m/n/10 Co-Autor, Examinador Ex-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 2329--2329
-[]\TU/lmr/m/n/10 Co-Autor, Examinador Ex-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 2329--2329
-[]\TU/lmr/m/n/10 Co-Autor, Examinador Ex-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 2329--2329
-[]\TU/lmr/m/n/10 Co-Autor, Examinador Ex-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 2329--2329
-[]\TU/lmr/m/n/10 Co-Autor, Examinador Ex-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 2329--2329
-[]\TU/lmr/m/n/10 Co-Autor, Examinador Ex-
- []
-
-
-Underfull \hbox (badness 6625) in paragraph at lines 2329--2329
-[]\TU/lmr/bx/n/10 Vera Aparecida Monteiro Da Silva
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 2329--2329
-[]\TU/lmr/m/n/10 Co-Autor, Examinador Ex-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 2329--2329
-[]\TU/lmr/m/n/10 Co-Autor, Examinador Ex-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 2329--2329
-[]\TU/lmr/m/n/10 Co-Autor, Examinador Ex-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 2329--2329
-[]\TU/lmr/m/n/10 Co-Autor, Examinador Ex-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 2329--2329
-[]\TU/lmr/m/n/10 Co-Autor, Examinador Ex-
- []
-
-[74
+[78
 
 ]
-Underfull \hbox (badness 10000) in paragraph at lines 2329--2329
+File: observatorio.png Graphic file (type bmp)
+<observatorio.png>
+[79]
+Underfull \hbox (badness 10000) in paragraph at lines 2554--2554
 []\TU/lmr/m/n/10 Co-Autor, Examinador Ex-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 2329--2329
+Underfull \hbox (badness 10000) in paragraph at lines 2554--2554
 []\TU/lmr/m/n/10 Co-Autor, Examinador Ex-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 2329--2329
+Underfull \hbox (badness 10000) in paragraph at lines 2554--2554
 []\TU/lmr/m/n/10 Co-Autor, Examinador Ex-
  []
 
 
-Underfull \hbox (badness 6625) in paragraph at lines 2329--2329
+Underfull \hbox (badness 10000) in paragraph at lines 2554--2554
+[]\TU/lmr/m/n/10 Co-Autor, Examinador Ex-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 2554--2554
+[]\TU/lmr/m/n/10 Co-Autor, Examinador Ex-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 2554--2554
+[]\TU/lmr/m/n/10 Co-Autor, Examinador Ex-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 2554--2554
+[]\TU/lmr/m/n/10 Co-Autor, Examinador Ex-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 2554--2554
+[]\TU/lmr/m/n/10 Co-Autor, Examinador Ex-
+ []
+
+
+Underfull \hbox (badness 6625) in paragraph at lines 2554--2554
 []\TU/lmr/bx/n/10 Vera Aparecida Monteiro Da Silva
  []
 
-[75] [76] [77]
-Underfull \hbox (badness 10000) in paragraph at lines 2399--2399
+
+Underfull \hbox (badness 10000) in paragraph at lines 2554--2554
+[]\TU/lmr/m/n/10 Co-Autor, Examinador Ex-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 2554--2554
+[]\TU/lmr/m/n/10 Co-Autor, Examinador Ex-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 2554--2554
+[]\TU/lmr/m/n/10 Co-Autor, Examinador Ex-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 2554--2554
+[]\TU/lmr/m/n/10 Co-Autor, Examinador Ex-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 2554--2554
+[]\TU/lmr/m/n/10 Co-Autor, Examinador Ex-
+ []
+
+[80
+
+]
+Underfull \hbox (badness 10000) in paragraph at lines 2554--2554
+[]\TU/lmr/m/n/10 Co-Autor, Examinador Ex-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 2554--2554
+[]\TU/lmr/m/n/10 Co-Autor, Examinador Ex-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 2554--2554
+[]\TU/lmr/m/n/10 Co-Autor, Examinador Ex-
+ []
+
+
+Underfull \hbox (badness 6625) in paragraph at lines 2554--2554
+[]\TU/lmr/bx/n/10 Vera Aparecida Monteiro Da Silva
+ []
+
+[81] [82] [83]
+Underfull \hbox (badness 10000) in paragraph at lines 2624--2624
 []\TU/lmr/bx/n/10 Ano
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 2399--2399
+Underfull \hbox (badness 10000) in paragraph at lines 2624--2624
 \TU/lmr/bx/n/10 (iní-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 2399--2399
+Underfull \hbox (badness 10000) in paragraph at lines 2624--2624
 []\TU/lmr/bx/n/10 Ano
  []
 
 
-Underfull \hbox (badness 2591) in paragraph at lines 2399--2399
+Underfull \hbox (badness 2591) in paragraph at lines 2624--2624
 []\TU/lmr/m/n/10 International Journal of Environ-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 2399--2399
+Underfull \hbox (badness 10000) in paragraph at lines 2624--2624
 []\TU/lmr/bx/n/10 Ano
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 2399--2399
+Underfull \hbox (badness 10000) in paragraph at lines 2624--2624
 \TU/lmr/bx/n/10 (iní-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 2399--2399
+Underfull \hbox (badness 10000) in paragraph at lines 2624--2624
 []\TU/lmr/bx/n/10 Ano
  []
 
 
-Underfull \hbox (badness 2591) in paragraph at lines 2399--2399
+Underfull \hbox (badness 2591) in paragraph at lines 2624--2624
 []\TU/lmr/m/n/10 International Journal of Environ-
  []
 
-[78]
-Underfull \hbox (badness 2245) in paragraph at lines 2421--2421
+[84]
+Underfull \hbox (badness 2245) in paragraph at lines 2646--2646
 []\TU/lmr/m/n/10 Associação Brasileira de Pesquisa e Pós-
  []
 
 
-Underfull \hbox (badness 2245) in paragraph at lines 2421--2421
+Underfull \hbox (badness 2245) in paragraph at lines 2646--2646
 []\TU/lmr/m/n/10 Associação Brasileira de Pesquisa e Pós-
  []
 
-[79]
-Underfull \hbox (badness 10000) in paragraph at lines 2438--2438
+[85]
+Underfull \hbox (badness 10000) in paragraph at lines 2663--2663
 []\TU/lmr/m/n/10 Editor for the
  []
 
 
-Underfull \hbox (badness 2213) in paragraph at lines 2438--2438
+Underfull \hbox (badness 2213) in paragraph at lines 2663--2663
 \TU/lmr/m/n/10 Evidence-Based Com-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 2438--2438
+Underfull \hbox (badness 10000) in paragraph at lines 2663--2663
 \TU/lmr/m/n/10 plementary and
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 2438--2438
+Underfull \hbox (badness 10000) in paragraph at lines 2663--2663
 []\TU/lmr/m/n/10 Editor for the
  []
 
 
-Underfull \hbox (badness 2213) in paragraph at lines 2438--2438
+Underfull \hbox (badness 2213) in paragraph at lines 2663--2663
 \TU/lmr/m/n/10 Evidence-Based Com-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 2438--2438
+Underfull \hbox (badness 10000) in paragraph at lines 2663--2663
 \TU/lmr/m/n/10 plementary and
  []
 
-[80] (./autoavaliacao-2017-2020.aux)
+[86] (./autoavaliacao-2017-2020.aux)
  ***********
 LaTeX2e <2025-11-01>
 L3 programming layer <2026-01-19>
@@ -3668,12 +3863,12 @@ LaTeX Warning: There were multiply-defined labels.
 
  ) 
 Here is how much of TeX's memory you used:
- 47025 strings out of 468174
- 986126 string characters out of 5433150
- 1639296 words of memory out of 5000000
- 75105 multiletter control sequences out of 15000+600000
- 631776 words of font info for 79 fonts, out of 8000000 for 9000
+ 47070 strings out of 468174
+ 989579 string characters out of 5433150
+ 1642386 words of memory out of 5000000
+ 75132 multiletter control sequences out of 15000+600000
+ 633722 words of font info for 93 fonts, out of 8000000 for 9000
  1348 hyphenation exceptions out of 8191
- 99i,19n,126p,1406b,4366s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 99i,19n,126p,1469b,4366s stack positions out of 10000i,1000n,20000p,200000b,200000s
 
-Output written on autoavaliacao-2017-2020.pdf (83 pages).
+Output written on autoavaliacao-2017-2020.pdf (89 pages).
