@@ -1,4 +1,4 @@
-This is XeTeX, Version 3.141592653-2.6-0.999997 (TeX Live 2025) (preloaded format=xelatex 2026.2.16)  13 DEC 2026 15:29
+This is XeTeX, Version 3.141592653-2.6-0.999997 (TeX Live 2025) (preloaded format=xelatex 2026.2.16)  18 DEC 2026 19:45
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -3300,62 +3300,126 @@ File: autoavaliacao-2010-2012_files/figure-latex/3-2-2-sintese-ods-1.png Graphi
 c file (type bmp)
 <autoavaliacao-2010-2012_files/figure-latex/3-2-2-sintese-ods-1.png>
 LaTeX Font Info:    Font shape `TU/latinmodern-math.otf(1)/m/n' will be
-(Font)              scaled to size 9.0pt on input line 1600.
+(Font)              scaled to size 9.0pt on input line 1602.
 LaTeX Font Info:    Font shape `TU/latinmodern-math.otf(1)/m/n' will be
-(Font)              scaled to size 6.0pt on input line 1600.
+(Font)              scaled to size 6.0pt on input line 1602.
 LaTeX Font Info:    Font shape `TU/latinmodern-math.otf(2)/m/n' will be
-(Font)              scaled to size 9.00082pt on input line 1600.
+(Font)              scaled to size 9.00082pt on input line 1602.
 LaTeX Font Info:    Font shape `TU/latinmodern-math.otf(2)/m/n' will be
-(Font)              scaled to size 6.00055pt on input line 1600.
+(Font)              scaled to size 6.00055pt on input line 1602.
 LaTeX Font Info:    Font shape `TU/latinmodern-math.otf(3)/m/n' will be
-(Font)              scaled to size 8.99904pt on input line 1600.
+(Font)              scaled to size 8.99904pt on input line 1602.
 LaTeX Font Info:    Font shape `TU/latinmodern-math.otf(3)/m/n' will be
-(Font)              scaled to size 5.99936pt on input line 1600.
+(Font)              scaled to size 5.99936pt on input line 1602.
 [52
 
 
 
 ] [53
 
-]
+] [54
+
+] [55] [56]
+Underfull \hbox (badness 1622) in paragraph at lines 1750--1750
+[]\TU/lmr/m/n/10 ESTADO, SOCIEDADE E DE-
+ []
+
+
+Underfull \hbox (badness 1622) in paragraph at lines 1750--1750
+[]\TU/lmr/m/n/10 ESTADO, SOCIEDADE E DE-
+ []
+
+[57] [58] [59] [60]
+Underfull \hbox (badness 1622) in paragraph at lines 1854--1854
+[]\TU/lmr/m/n/10 ESTADO, SOCIEDADE E DE-
+ []
+
+
+Underfull \hbox (badness 1622) in paragraph at lines 1854--1854
+[]\TU/lmr/m/n/10 ESTADO, SOCIEDADE E DE-
+ []
+
+[61]
+Underfull \hbox (badness 10000) in paragraph at lines 1892--1892
+[]\TU/lmr/m/n/10 AQUICULTURA COMO PROMOTORA DE DESENVOLVI-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1892--1892
+[]\TU/lmr/m/n/10 AQUICULTURA COMO PROMOTORA DE DESENVOLVI-
+ []
+
+[62] [63]
+Underfull \hbox (badness 1122) in paragraph at lines 1920--1920
+\TU/lmr/m/n/10 CONSUMO COMO COMPLEMENTO ALIMENTAR DE PÓS-
+ []
+
+
+Underfull \hbox (badness 1325) in paragraph at lines 1920--1920
+[]\TU/lmr/m/n/10 RESULTADO PARCIAL DAS CARACTERÍSTICAS SENSORI-
+ []
+
+
+Underfull \hbox (badness 1122) in paragraph at lines 1920--1920
+\TU/lmr/m/n/10 CONSUMO COMO COMPLEMENTO ALIMENTAR DE PÓS-
+ []
+
+
+Underfull \hbox (badness 1325) in paragraph at lines 1920--1920
+[]\TU/lmr/m/n/10 RESULTADO PARCIAL DAS CARACTERÍSTICAS SENSORI-
+ []
+
+[64] [65]
+Underfull \hbox (badness 10000) in paragraph at lines 1967--1967
+[]\TU/lmr/m/n/10 AQUICULTURA COMO PROMOTORA DE DESENVOLVI-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1967--1967
+[]\TU/lmr/m/n/10 AQUICULTURA COMO PROMOTORA DE DESENVOLVI-
+ []
+
+[66] [67]
 File: site.png Graphic file (type bmp)
 <site.png>
-[54]
+[68
+
+]
 File: observatorio.png Graphic file (type bmp)
 <observatorio.png>
-[55]
-Underfull \hbox (badness 10000) in paragraph at lines 1708--1708
+[69]
+Underfull \hbox (badness 10000) in paragraph at lines 2049--2049
 []\TU/lmr/m/n/10 Co-Autor, Examinador Ex-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1708--1708
+Underfull \hbox (badness 10000) in paragraph at lines 2049--2049
 []\TU/lmr/m/n/10 Co-Autor, Examinador Ex-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1708--1708
+Underfull \hbox (badness 10000) in paragraph at lines 2049--2049
 []\TU/lmr/m/n/10 Co-Autor, Examinador Ex-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1708--1708
+Underfull \hbox (badness 10000) in paragraph at lines 2049--2049
 []\TU/lmr/m/n/10 Co-Autor, Examinador Ex-
  []
 
-[56
+[70
 
-] [57]
-Underfull \hbox (badness 2245) in paragraph at lines 1749--1749
+] [71]
+Underfull \hbox (badness 2245) in paragraph at lines 2090--2090
 []\TU/lmr/m/n/10 Associação Brasileira de Pesquisa e Pós-
  []
 
 
-Underfull \hbox (badness 2245) in paragraph at lines 1749--1749
+Underfull \hbox (badness 2245) in paragraph at lines 2090--2090
 []\TU/lmr/m/n/10 Associação Brasileira de Pesquisa e Pós-
  []
 
-[58] (./autoavaliacao-2010-2012.aux)
+[72] (./autoavaliacao-2010-2012.aux)
  ***********
 LaTeX2e <2025-11-01>
 L3 programming layer <2026-01-19>
@@ -3365,12 +3429,12 @@ LaTeX Warning: There were multiply-defined labels.
 
  ) 
 Here is how much of TeX's memory you used:
- 46682 strings out of 468174
- 981037 string characters out of 5433150
+ 46764 strings out of 468174
+ 982924 string characters out of 5433150
  1637442 words of memory out of 5000000
- 74744 multiletter control sequences out of 15000+600000
+ 74826 multiletter control sequences out of 15000+600000
  633722 words of font info for 93 fonts, out of 8000000 for 9000
  1348 hyphenation exceptions out of 8191
  99i,19n,126p,1469b,3784s stack positions out of 10000i,1000n,20000p,200000b,200000s
 
-Output written on autoavaliacao-2010-2012.pdf (61 pages).
+Output written on autoavaliacao-2010-2012.pdf (75 pages).
